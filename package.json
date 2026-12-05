@@ -1,8 +1,8 @@
 {
-  "name": "web-on-thi",
+  "name": "nmkt",
   "private": true,
   "version": "1.0.0",
-  "description": "Ứng dụng web ôn thi trắc nghiệm Kế toán (React + Vite + Tailwind CSS)",
+  "description": "Ứng dụng web ôn thi trắc nghiệm Nhập môn Kế toán (React + Vite + Tailwind CSS)",
   "type": "module",
   "scripts": {
     "dev": "vite",

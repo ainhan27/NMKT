@@ -24,7 +24,7 @@ export default function Header({ state, session, dispatch }) {
           <span className="grid h-8 w-8 place-items-center rounded-lg bg-accent text-on-accent">
             <Icon name="check" className="h-5 w-5" strokeWidth={3} />
           </span>
-          <span className="hidden text-[15px] font-semibold tracking-tight md:block">Ôn thi Kế toán</span>
+          <span className="hidden text-[15px] font-semibold tracking-tight md:block">Nhập môn Kế toán</span>
         </div>
 
         <label className="relative min-w-0 flex-1 sm:max-w-sm">

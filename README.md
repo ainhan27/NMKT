@@ -1,6 +1,6 @@
-﻿# Ôn thi Kế toán – Web ôn thi trắc nghiệm
+# Nhập môn Kế toán – Web ôn thi trắc nghiệm
 
-Ứng dụng web ôn thi trắc nghiệm (React + Vite + Tailwind CSS), dùng mượt trên cả máy tính và điện thoại.
+Ứng dụng web ôn thi trắc nghiệm môn Nhập môn Kế toán (React + Vite + Tailwind CSS), dùng mượt trên cả máy tính và điện thoại.
 
 ## Dữ liệu
 
