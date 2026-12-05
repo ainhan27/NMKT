@@ -1,11 +1,11 @@
 {
  "id": "de-233",
  "title": "Đề 233",
- "subtitle": "HK1 2024-2025 · ảnh chụp 6 trang",
- "sourceTitle": "Đề 233 (HK1 2024-2025, 50 câu, ảnh chụp 6 trang)",
+ "subtitle": "HK1 2024-2025",
+ "sourceTitle": "Đề 233 (HK1 2024-2025, 50 câu)",
  "missingNotes": [
-  "Câu 16, 17. Không có trong ảnh (phần đầu trang 3 bị cắt).",
-  "Câu 25, 26. Không đọc được: Câu 25 (\"Tài liệu nào được hình thành trong giai đoạn thu thập thông tin?\") mới có câu hỏi, các phương án nằm ở mép bị cắt; câu 26 không có trong ảnh."
+  "Câu 16, 17. Không có trong đề gốc (phần đầu trang 3 bị cắt).",
+  "Câu 25, 26. Không đọc được: Câu 25 (\"Tài liệu nào được hình thành trong giai đoạn thu thập thông tin?\") mới có câu hỏi, các phương án nằm ở mép bị cắt; câu 26 không có trong đề gốc."
  ],
  "questions": [
   {
@@ -220,7 +220,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Bút toán điều chỉnh luôn làm tăng doanh thu hoặc chi phí. Đề 345 câu 40 có cùng các phương án đầy đủ: A là \"cơ sở tiền\" (sai, phải là cơ sở dồn tích), C là \"nguyên tắc giá gốc\" (sai), D là \"chỉ liên quan TK doanh thu, chi phí\" (sai). Các phương án ở đây bị cắt ở mép ảnh.",
+   "explanation": "Bút toán điều chỉnh luôn làm tăng doanh thu hoặc chi phí. Đề 345 câu 40 có cùng các phương án đầy đủ: A là \"cơ sở tiền\" (sai, phải là cơ sở dồn tích), C là \"nguyên tắc giá gốc\" (sai), D là \"chỉ liên quan TK doanh thu, chi phí\" (sai). Các phương án ở đây bị cắt trong đề gốc.",
    "needsReview": true,
    "incomplete": false
   },
@@ -600,7 +600,7 @@
    "question": "Tài liệu nào được hình thành trong giai đoạn thu thập thông tin?",
    "options": [],
    "answer": null,
-   "explanation": "Các phương án bị cắt ở mép ảnh, không đọc được. Đề 345 (câu 39) có cùng câu hỏi với đáp án đúng là \"Chứng từ kế toán\".",
+   "explanation": "Các phương án bị cắt trong đề gốc, không đọc được. Đề 345 (câu 39) có cùng câu hỏi với đáp án đúng là \"Chứng từ kế toán\".",
    "needsReview": false,
    "incomplete": true
   },
@@ -812,7 +812,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Chi phí vận chuyển tính vào giá gốc: Nợ 156: 9.850 / Có 331: 9.000 / Có 111: 850. Phương án C bị cắt (có thể là hai bút toán tương đương), D không còn trong ảnh.",
+   "explanation": "Chi phí vận chuyển tính vào giá gốc: Nợ 156: 9.850 / Có 331: 9.000 / Có 111: 850. Phương án C bị cắt (có thể là hai bút toán tương đương), D không còn trong đề gốc.",
    "needsReview": true,
    "incomplete": false
   },
@@ -849,7 +849,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sổ chi tiết theo dõi các đối tượng cần quản lý chi tiết; D là phương án có chữ \"chi tiết\" (chữ trong ảnh đọc không chắc chắn).",
+   "explanation": "Sổ chi tiết theo dõi các đối tượng cần quản lý chi tiết; D là phương án có chữ \"chi tiết\" (chữ trong đề gốc đọc không chắc chắn).",
    "needsReview": true,
    "incomplete": false
   },

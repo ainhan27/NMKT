@@ -1,5 +1,5 @@
 import { EXAMS } from '../data/index.js'
-import { RANDOM_SIZE } from '../state.js'
+import { RANDOM_MINUTES, RANDOM_SIZE } from '../state.js'
 import Icon from './Icon.jsx'
 import Timer from './Timer.jsx'
 
@@ -49,7 +49,7 @@ export default function Header({ state, session, dispatch }) {
               ))}
             </optgroup>
             <optgroup label="Luyện tập thông minh">
-              <option value="random">🎲 Thi thử tổng hợp ngẫu nhiên {RANDOM_SIZE} câu</option>
+              <option value="random">🎲 Thi thử tổng hợp ngẫu nhiên {RANDOM_SIZE} câu · {RANDOM_MINUTES} phút</option>
               <option value="wrong">↻ Chỉ làm lại các câu sai ({wrongCount})</option>
             </optgroup>
           </select>

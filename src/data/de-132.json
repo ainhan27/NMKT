@@ -1,10 +1,10 @@
 {
  "id": "de-132",
  "title": "Đề 132",
- "subtitle": "HK1 2024-2025 · ảnh chụp",
- "sourceTitle": "Đề 132 (HK1 2024-2025, ảnh chụp)",
+ "subtitle": "HK1 2024-2025",
+ "sourceTitle": "Đề 132 (HK1 2024-2025)",
  "missingNotes": [
-  "Câu 20 đến câu 27. Không có trong ảnh (trang 3 của đề bị thiếu)."
+  "Câu 20 đến câu 27. Không có trong đề gốc (trang 3 của đề bị thiếu)."
  ],
  "questions": [
   {
@@ -226,7 +226,7 @@
   {
    "id": "de-132-9",
    "num": 9,
-   "question": "(Đầu câu bị cắt ở mép ảnh. Đọc được: \"... giá mua là 60 triệu đồng, chi phí vận chuyển hàng hoá về nhập kho ... triệu đồng, Công ty được hưởng chiết khấu 2% do thanh toán sớm. Giá gốc của lô hàng hoá là:\")",
+   "question": "(Đầu câu bị cắt trong đề gốc. Đọc được: \"... giá mua là 60 triệu đồng, chi phí vận chuyển hàng hoá về nhập kho ... triệu đồng, Công ty được hưởng chiết khấu 2% do thanh toán sớm. Giá gốc của lô hàng hoá là:\")",
    "options": [
     {
      "key": "A",
@@ -496,10 +496,10 @@
   {
    "id": "de-132-19",
    "num": 19,
-   "question": "Trường hợp nào sau đây được phép ghi nhận là doanh thu/thu nhập của một Công ty? [phương án nằm ở trang 3, không có trong ảnh]",
+   "question": "Trường hợp nào sau đây được phép ghi nhận là doanh thu/thu nhập của một Công ty? [phương án nằm ở trang 3, không có trong đề gốc]",
    "options": [],
    "answer": null,
-   "explanation": "Phương án nằm ở trang 3 của đề, không có trong ảnh chụp.",
+   "explanation": "Phương án nằm ở trang 3 của đề, không có trong đề gốc.",
    "needsReview": false,
    "incomplete": true
   },

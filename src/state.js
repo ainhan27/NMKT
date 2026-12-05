@@ -1,7 +1,8 @@
 import { EXAMS, EXAM_BY_ID } from './data/index.js'
 
 export const STORAGE_KEY = 'web-on-thi:v1'
-export const RANDOM_SIZE = 40
+export const RANDOM_SIZE = 60
+export const RANDOM_MINUTES = 60
 
 /** Tra cứu nhanh mọi câu hỏi theo id, kèm tên đề gốc. */
 export const QUESTION_BY_ID = {}
@@ -71,7 +72,7 @@ function playableCount(ids) {
 export function createSession(id, shuffle, wrongBank) {
   const meta = sessionMeta(id, wrongBank)
   if (!meta) return null
-  const duration = durationFor(Math.max(1, playableCount(meta.baseIds)))
+  const duration = meta.kind === 'random' ? RANDOM_MINUTES * 60 : durationFor(Math.max(1, playableCount(meta.baseIds)))
   return {
     id,
     ...meta,
@@ -160,6 +161,8 @@ export function initState(saved) {
   const sessions = {}
   for (const [id, s] of Object.entries(state.sessions || {})) {
     const clean = sanitizeSession(s)
+    // Đề ngẫu nhiên cũ (40 câu) được thay bằng đề mới đúng kích thước hiện tại.
+    if (id === 'random' && clean && clean.order.length !== RANDOM_SIZE) continue
     if (clean && (clean.order.length || id === 'wrong')) sessions[id] = clean
   }
   state.sessions = sessions

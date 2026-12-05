@@ -7,7 +7,7 @@ import QuestionCard from './components/QuestionCard.jsx'
 import Modal from './components/Modal.jsx'
 import Icon from './components/Icon.jsx'
 import { EXAMS, EXAM_BY_ID } from './data/index.js'
-import { QUESTION_BY_ID, TOTAL_QUESTIONS, initState, loadSaved, persist, reducer, sessionStats } from './state.js'
+import { QUESTION_BY_ID, RANDOM_SIZE, TOTAL_QUESTIONS, initState, loadSaved, persist, reducer, sessionStats } from './state.js'
 
 function NavButtons({ session, onGo, className = '' }) {
   const last = session.order.length - 1
@@ -148,7 +148,7 @@ export default function App() {
   const reset = useCallback(() => {
     const msg =
       session.kind === 'random'
-        ? 'Tạo đề ngẫu nhiên 40 câu mới? Bài đang làm sẽ bị xóa.'
+        ? `Tạo đề ngẫu nhiên ${RANDOM_SIZE} câu mới? Bài đang làm sẽ bị xóa.`
         : session.kind === 'wrong'
           ? 'Bắt đầu lượt mới với các câu vẫn còn sai?'
           : 'Làm lại đề này từ đầu? Toàn bộ đáp án đã chọn sẽ bị xóa.'

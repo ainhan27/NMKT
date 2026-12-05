@@ -1,4 +1,4 @@
-# Ôn thi Kế toán – Web ôn thi trắc nghiệm
+﻿# Ôn thi Kế toán – Web ôn thi trắc nghiệm
 
 Ứng dụng web ôn thi trắc nghiệm (React + Vite + Tailwind CSS), dùng mượt trên cả máy tính và điện thoại.
 
@@ -11,7 +11,7 @@
 ## Tính năng
 
 - Chế độ **Ôn tập** (biết ngay đúng/sai + lời giải) và **Thi thật** (ẩn kết quả, chấm khi nộp bài, tự nộp khi hết giờ).
-- Thi thử tổng hợp ngẫu nhiên 40 câu, làm lại các câu sai, đảo câu & đáp án, đánh dấu câu cần xem lại.
+- Thi thử tổng hợp ngẫu nhiên 60 câu (60 phút), làm lại các câu sai, đảo câu & đáp án, đánh dấu câu cần xem lại.
 - Đồng hồ đếm ngược (tạm dừng / reset), Light/Dark Mode, tự lưu tiến độ vào `localStorage`.
 - Phím tắt: `A–D` hoặc `1–4` chọn đáp án, `← / →` chuyển câu, `F` đánh dấu.
 
@@ -23,3 +23,4 @@ npm run dev
 ```
 
 Mỗi lần push lên nhánh `main`, GitHub Actions tự build và deploy lên GitHub Pages.
+
