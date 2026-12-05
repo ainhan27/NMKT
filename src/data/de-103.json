@@ -1,0 +1,1332 @@
+{
+ "id": "de-103",
+ "title": "Đề 103",
+ "subtitle": "HK1 2025-2026",
+ "sourceTitle": "Đề 103 (HK1 2025-2026, 49 câu)",
+ "missingNotes": [],
+ "questions": [
+  {
+   "id": "de-103-1",
+   "num": 1,
+   "question": "Kế toán theo cơ sở tiền, chi phí được ghi nhận khi nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khi có hoá đơn chứng từ"
+    },
+    {
+     "key": "B",
+     "text": "Khi hàng hoá/dịch vụ được sử dụng"
+    },
+    {
+     "key": "C",
+     "text": "Khi phát sinh nghĩa vụ thanh toán"
+    },
+    {
+     "key": "D",
+     "text": "Khi chi tiền"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Theo cơ sở tiền, chi phí được ghi nhận khi thực chi tiền.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-2",
+   "num": 2,
+   "question": "Đầu kỳ, tổng tài sản của doanh nghiệp là 500 triệu đồng, nợ phải trả là 100 triệu đồng, vậy vốn chủ sở hữu của doanh nghiệp tại đầu kỳ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "600 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "400 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "500 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "100 triệu đồng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "VCSH = 500 − 100 = 400 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-3",
+   "num": 3,
+   "question": "Tài khoản nào sau đây chỉ có số dư bên Nợ:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tài khoản 421 \"Lợi nhuận sau thuế chưa phân phối\""
+    },
+    {
+     "key": "B",
+     "text": "Tài khoản 331 \"Phải trả người bán\""
+    },
+    {
+     "key": "C",
+     "text": "Tài khoản 156 \"Hàng hóa\""
+    },
+    {
+     "key": "D",
+     "text": "Tài khoản 131 \"Phải thu khách hàng\""
+    }
+   ],
+   "answer": "C",
+   "explanation": "TK 156 (tài sản) chỉ có số dư Nợ; 131, 331, 421 là tài khoản lưỡng tính.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-4",
+   "num": 4,
+   "question": "Định khoản nghiệp vụ kinh tế \"Khách hàng A ứng trước tiền cho doanh nghiệp để mua hàng hoá bằng chuyển khoản 200 triệu đồng\":",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 112: 200 triệu đồng / Có TK 131: 200 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 331: 200 triệu đồng / Có TK 112: 200 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 131: 200 triệu đồng / Có TK 112: 200 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 112: 200 triệu đồng / Có TK 331: 200 triệu đồng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Khách hàng ứng trước tiền ghi vào bên Có TK 131 (người mua trả tiền trước): Nợ 112 / Có 131.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-5",
+   "num": 5,
+   "question": "Tài sản ngắn hạn và nợ ngắn hạn của doanh nghiệp lần lượt là 300 triệu và 400 triệu đồng. Vậy Hệ số thanh toán ngắn hạn của doanh nghiệp là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "0,25"
+    },
+    {
+     "key": "B",
+     "text": "0,3"
+    },
+    {
+     "key": "C",
+     "text": "1,3"
+    },
+    {
+     "key": "D",
+     "text": "0,75"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hệ số thanh toán ngắn hạn = 300 / 400 = 0,75.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-6",
+   "num": 6,
+   "question": "Nghiệp vụ \"Vay ngân hàng trả nợ nhà cung cấp\" được ghi vào sổ cái của những TK nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sổ cái TK 341 và sổ cái TK 131"
+    },
+    {
+     "key": "B",
+     "text": "Sổ cái TK 314 và sổ cái TK 131"
+    },
+    {
+     "key": "C",
+     "text": "Sổ cái TK 314 và sổ cái TK 331"
+    },
+    {
+     "key": "D",
+     "text": "Sổ cái TK 341 và sổ cái TK 331"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Vay ngân hàng trả nhà cung cấp: Nợ 331 / Có 341, nên ghi Sổ Cái TK 341 và TK 331.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-7",
+   "num": 7,
+   "question": "Có các khoản mục liên quan đến cân bằng kế toán của công ty A vào ngày 31/12/N (triệu đồng): Tiền 100; Phải thu khách hàng 50; Tài sản cố định 500; Phải trả người bán 150; Trả trước cho người bán 30; Hàng hóa 70; Vốn chủ sở hữu X; Hao mòn tài sản cố định lũy kế 50. Tìm X?",
+   "options": [
+    {
+     "key": "A",
+     "text": "550"
+    },
+    {
+     "key": "B",
+     "text": "670"
+    },
+    {
+     "key": "C",
+     "text": "650"
+    },
+    {
+     "key": "D",
+     "text": "490"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tài sản = 100 + 50 + 500 + 30 + 70 − 50 = 700; X = 700 − 150 = 550.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-8",
+   "num": 8,
+   "question": "Trong tháng 10, doanh nghiệp bán hàng thu bằng tiền mặt: 40 triệu đồng, bán hàng thu bằng tiền gửi ngân hàng 200 triệu đồng, cung cấp dịch vụ cho khách hàng chưa thu tiền 240 triệu đồng, khách hàng trả nợ 60 triệu đồng, khách hàng ứng tiền trước 50 triệu đồng chưa nhận hàng. Doanh thu bán hàng và cung cấp dịch vụ tháng 10 của doanh nghiệp là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "530 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "350 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "590 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "480 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Doanh thu = 40 + 200 + 240 = 480 triệu; khách trả nợ và khách ứng trước không phải doanh thu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-9",
+   "num": 9,
+   "question": "Nghiệp vụ nào ghi vào bên nợ TK 156",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhập kho hàng hóa chưa trả tiền cho nhà cung cấp"
+    },
+    {
+     "key": "B",
+     "text": "Nhập kho nguyên vật liệu trả bằng chuyển khoản"
+    },
+    {
+     "key": "C",
+     "text": "Nhập kho công cụ dụng cụ trả bằng tiền mặt"
+    },
+    {
+     "key": "D",
+     "text": "Nhập kho thành phẩm đã hoàn thành khâu sản xuất"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Nợ TK 156 khi nhập kho hàng hóa; NVL là 152, CCDC là 153, thành phẩm là 155.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-10",
+   "num": 10,
+   "question": "Vào ngày 01/10/N, Công ty A thanh toán bằng chuyển khoản 120 triệu đồng cho tiền thuê văn phòng trong 1 năm. Thời gian thuê bắt đầu từ ngày 1/10/N, kỳ kế toán là quý, bút toán điều chỉnh vào ngày 31/12/N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 642: 120 triệu đồng / Có TK 112: 120 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 642: 120 triệu đồng / Có TK 242: 120 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 642: 30 triệu đồng / Có TK 112: 30 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 642: 30 triệu đồng / Có TK 242: 30 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chi phí thuê 3 tháng = 120 × 3/12 = 30 triệu: Nợ 642 / Có 242.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-11",
+   "num": 11,
+   "question": "Doanh nghiệp nhập khẩu một lô hàng điện tử từ Nhật Bản. Trong quá trình vận chuyển, doanh nghiệp mua bảo hiểm cho hàng hóa. Chi phí bảo hiểm này được kế toán ghi nhận vào:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi phí quản lý doanh nghiệp"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí bán hàng"
+    },
+    {
+     "key": "C",
+     "text": "Giá gốc hàng hóa nhập kho"
+    },
+    {
+     "key": "D",
+     "text": "Chi phí tài chính"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chi phí bảo hiểm hàng nhập khẩu trong quá trình vận chuyển được tính vào giá gốc hàng hóa.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-12",
+   "num": 12,
+   "question": "Vào ngày 01/3/N, Bates Board Shop bán 300 ván lướt sóng trực tiếp tại cửa hàng cho một trạm cứu hộ địa phương với giá bán 400 USD mỗi chiếc. Giá vốn đối với Bates là 140 USD mỗi chiếc. Ngày hóa đơn là ngày 01/3/N. Bates nhận được toàn bộ tiền hàng vào ngày 10/3/N. Bút toán nhật ký cho Bates để ghi nhận các nghiệp vụ bán hàng ngày 01/3/N là (đề gốc ghi đơn vị bằng ký hiệu đô la):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 111: 120.000 USD / Có TK 511: 120.000 USD; Nợ TK 632: 42.000 USD / Có TK 156: 42.000 USD"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 131: 116.400 USD / Có TK 511: 116.400 USD; Nợ TK 632: 42.000 USD / Có TK 156: 42.000 USD"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 131: 120.000 USD / Có TK 511: 120.000 USD; Nợ TK 156: 42.000 USD / Có TK 632: 42.000 USD"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 131: 120.000 USD / Có TK 511: 120.000 USD; Nợ TK 632: 42.000 USD / Có TK 156: 42.000 USD"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Bán chịu (thu tiền sau): Nợ 131 / Có 511: 300 × 400 = 120.000 USD; giá vốn Nợ 632 / Có 156: 300 × 140 = 42.000 USD.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-13",
+   "num": 13,
+   "question": "Tình hình tài sản, nguồn hình thành tài sản và kết quả hoạt động kinh doanh của Công ty trong quý 4/2024 (đơn vị 1.000 VND): Tài sản 550.000 (01/10) và 600.000 (31/12); Nợ phải trả 200.000 (01/10) và z (31/12); Vốn chủ sở hữu 350.000 (01/10) và y (31/12); Doanh thu quý 4: 800.000; Chi phí quý 4: 700.000. Tìm giá trị của y và z.",
+   "options": [
+    {
+     "key": "A",
+     "text": "y = 450.000, z = 150.000"
+    },
+    {
+     "key": "B",
+     "text": "y = 350.000, z = 700.000"
+    },
+    {
+     "key": "C",
+     "text": "y = 450.000, z = 1.050.000"
+    },
+    {
+     "key": "D",
+     "text": "y = 250.000, z = 350.000"
+    }
+   ],
+   "answer": "A",
+   "explanation": "y = 350.000 + (800.000 − 700.000) = 450.000; z = 600.000 − 450.000 = 150.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-14",
+   "num": 14,
+   "question": "Doanh nghiệp mua hàng hóa nhập kho trị giá 30 triệu đồng, chưa thanh toán cho nhà cung cấp, kế toán định khoản như sau:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 211: 30 triệu đồng / Có TK 331: 30 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 331: 30 triệu đồng / Có TK 156: 30 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 155: 30 triệu đồng / Có TK 331: 30 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 156: 30 triệu đồng / Có TK 331: 30 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Mua hàng nhập kho chưa trả tiền: Nợ 156 / Có 331.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-15",
+   "num": 15,
+   "question": "Một doanh nghiệp hạch toán hàng tồn kho theo phương pháp kiểm kê định kỳ có giá trị hàng tồn đầu kỳ là 50 triệu đồng, giá trị hàng mua vào trong kỳ là 200 triệu đồng. Giá trị hàng tồn kho cuối kỳ là 80 triệu đồng, giá vốn hàng bán là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "300 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "170 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "380 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "350 triệu đồng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Giá vốn (KKĐK) = Tồn đầu + Mua trong kỳ − Tồn cuối = 50 + 200 − 80 = 170 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-16",
+   "num": 16,
+   "question": "Tổng giá vốn hàng bán trong năm là 1 tỷ đồng, tổng doanh thu 1,1 tỷ đồng. Bút toán khóa sổ giá vốn hàng bán trong năm là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 911: 1,1 tỷ đồng / Có TK 632: 1,1 tỷ đồng"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 911: 1 tỷ đồng / Có TK 632: 1 tỷ đồng"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 632: 1,1 tỷ đồng / Có TK 911: 1,1 tỷ đồng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 632: 1 tỷ đồng / Có TK 911: 1 tỷ đồng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kết chuyển giá vốn: Nợ 911 / Có 632 đúng bằng giá vốn 1 tỷ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-17",
+   "num": 17,
+   "question": "Kế toán hạch toán nghiệp vụ mua hàng hoá nhập kho, tiền hàng được trừ vào số tiền ứng trước cho người bán. Đến cuối tháng, hàng hoá vẫn chưa về nhập kho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 156 / Có TK 331"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 331 / Có TK 156"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 151 / Có TK 331"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 331 / Có TK 151"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hàng mua chưa về là hàng mua đang đi đường, trừ vào tiền ứng trước: Nợ 151 / Có 331.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-18",
+   "num": 18,
+   "question": "Nếu hệ số nợ của doanh nghiệp là 60% thì tỷ suất tự tài trợ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "60%"
+    },
+    {
+     "key": "B",
+     "text": "160%"
+    },
+    {
+     "key": "C",
+     "text": "40%"
+    },
+    {
+     "key": "D",
+     "text": "100%"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tỷ suất tự tài trợ = 1 − hệ số nợ = 1 − 60% = 40%.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-19",
+   "num": 19,
+   "question": "Công ty A chi tiền gửi ngân hàng thanh toán lãi vay 10 triệu đồng. Ảnh hưởng đối với cân bằng kế toán là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng tài sản này, giảm tài sản khác"
+    },
+    {
+     "key": "B",
+     "text": "Tăng tài sản, tăng nợ phải trả"
+    },
+    {
+     "key": "C",
+     "text": "Giảm tài sản, giảm vốn chủ sở hữu"
+    },
+    {
+     "key": "D",
+     "text": "Giảm tài sản, giảm nợ phải trả"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Trả lãi vay là chi phí: tiền gửi (TS) giảm, chi phí tăng làm VCSH giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-20",
+   "num": 20,
+   "question": "Giao dịch nào sau đây chỉ thay đổi kết cấu tài sản, không ảnh hưởng đến tổng giá trị tài sản",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trả nợ 100 triệu đồng cho nhà cung cấp bằng tiền mặt"
+    },
+    {
+     "key": "B",
+     "text": "Mua hàng hoá chưa trả tiền cho người bán là 100 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Khách hàng trả nợ 100 triệu đồng bằng tiền gửi ngân hàng"
+    },
+    {
+     "key": "D",
+     "text": "Chủ sở hữu rút vốn bằng chuyển khoản là 100 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Khách trả nợ bằng TGNH: tiền gửi tăng, phải thu giảm – chỉ đổi kết cấu tài sản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-21",
+   "num": 21,
+   "question": "Số dư TK doanh thu chưa thực hiện (TK 3387) của công ty A tại ngày 31/12/N là 100 triệu đồng. Số dư này được trình bày ở phần:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Doanh thu bán hàng và cung cấp dịch vụ trên BC KQHĐKD"
+    },
+    {
+     "key": "B",
+     "text": "Nợ phải trả trên bảng cân đối kế toán"
+    },
+    {
+     "key": "C",
+     "text": "Tài sản trên bảng cân đối kế toán"
+    },
+    {
+     "key": "D",
+     "text": "Vốn chủ sở hữu trên bảng cân đối kế toán"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Doanh thu chưa thực hiện (3387) là nợ phải trả trên BCĐKT.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-22",
+   "num": 22,
+   "question": "Công ty A có doanh thu 900tr, giá vốn 700tr, doanh thu tài chính 50tr, chi phí tài chính 40tr, chi phí bán hàng 50tr, chi phí quản lý 100tr. Lợi nhuận thuần là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "150 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "200 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "60 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "210 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "LN thuần = 900 − 700 + 50 − 40 − 50 − 100 = 60 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-23",
+   "num": 23,
+   "question": "Ngày 31/12/2024, Công ty A đã hoàn thành cung cấp dịch vụ cho khách hàng nhưng khách hàng chưa trả tiền. Ghi nhận doanh thu này là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Doanh thu hoãn lại"
+    },
+    {
+     "key": "B",
+     "text": "Doanh thu dồn tích"
+    },
+    {
+     "key": "C",
+     "text": "Doanh thu nhận trước"
+    },
+    {
+     "key": "D",
+     "text": "Doanh thu chưa thực hiện"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Đã cung cấp dịch vụ nhưng chưa thu tiền là doanh thu dồn tích.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-24",
+   "num": 24,
+   "question": "Mua hàng nhập kho chưa thanh toán 30tr; mua hàng nhập kho 70tr trừ vào tiền đã ứng trước. Tổng tài sản đơn vị sẽ tăng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "40 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "100 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "30 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "70 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Mua chịu: TS +30; mua trừ vào tiền ứng trước: hàng +70, khoản ứng trước −70. Tổng tài sản tăng 30 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-25",
+   "num": 25,
+   "question": "Khách báo đã nhận lô hàng (giá bán 120tr, giá vốn 90tr). Tiền hàng trừ vào tiền khách ứng trước. Bút toán ghi nhận:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 632: 90 triệu / Có TK 157: 90 triệu; Nợ TK 131: 120 triệu / Có TK 511: 120 triệu"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 632: 90 triệu / Có TK 157: 90 triệu; Nợ TK 331: 120 triệu / Có TK 511: 120 triệu"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 632: 90 triệu / Có TK 156: 90 triệu; Nợ TK 131: 120 triệu / Có TK 511: 120 triệu"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 632: 90 triệu / Có TK 157: 90 triệu; Nợ TK 331: 120 triệu / Có TK 511: 120 triệu"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Hàng gửi đi bán (157) được khách chấp nhận: Nợ 632 / Có 157: 90; doanh thu trừ vào tiền khách ứng trước: Nợ 131 / Có 511: 120.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-26",
+   "num": 26,
+   "question": "Công ty A thay đổi phương pháp khấu hao không lý do chính đáng và không trình bày trên BCTC. Vi phạm nguyên tắc:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên tắc phù hợp"
+    },
+    {
+     "key": "B",
+     "text": "Nguyên tắc trọng yếu"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên tắc kỳ kế toán"
+    },
+    {
+     "key": "D",
+     "text": "Nguyên tắc nhất quán"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Thay đổi phương pháp khấu hao không có lý do và không thuyết minh là vi phạm nguyên tắc nhất quán.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-27",
+   "num": 27,
+   "question": "Chi phí nào không thuộc chi phí bán hàng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi phí lương phải trả cho bộ phận kế toán"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí thuê công nhân bốc xếp hàng chuyển đến các đại lý"
+    },
+    {
+     "key": "C",
+     "text": "Chi phí hoa hồng cho các đại lý"
+    },
+    {
+     "key": "D",
+     "text": "Chi phí lương phải trả cho bộ phận marketing"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Lương bộ phận kế toán là chi phí quản lý doanh nghiệp, không phải chi phí bán hàng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-28",
+   "num": 28,
+   "question": "Công ty A có lãi gộp 200tr, giá vốn 400tr. Doanh thu bán hàng năm N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "600 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "500 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "300 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "200 triệu đồng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Doanh thu = Lãi gộp + Giá vốn = 200 + 400 = 600 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-29",
+   "num": 29,
+   "question": "Khoản mục nào không trình bày ở nợ phải trả trên bảng cân đối kế toán:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thuế và các khoản phải nộp Nhà nước"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí phải trả"
+    },
+    {
+     "key": "C",
+     "text": "Chi phí trả trước"
+    },
+    {
+     "key": "D",
+     "text": "Quỹ khen thưởng phúc lợi"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chi phí trả trước là tài sản, không trình bày ở phần nợ phải trả.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-30",
+   "num": 30,
+   "question": "Giá trị chỉ tiêu \"Tài sản ngắn hạn\" 1 tỷ đồng cho biết:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên giá tài sản cố định là 1 tỷ đồng."
+    },
+    {
+     "key": "B",
+     "text": "Tổng tài sản sẽ được chuyển hóa thành tiền hoặc sử dụng trong vòng 1 năm là 1 tỷ đồng."
+    },
+    {
+     "key": "C",
+     "text": "Tổng tài sản sẽ được chuyển hóa thành tiền hoặc sử dụng trên 1 năm là 1 tỷ đồng."
+    },
+    {
+     "key": "D",
+     "text": "Tổng giá trị tài sản là 1 tỷ đồng."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tài sản ngắn hạn là tài sản chuyển hóa thành tiền hoặc sử dụng trong vòng 1 năm (hoặc 1 chu kỳ kinh doanh).",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-31",
+   "num": 31,
+   "question": "Số dư đầu kỳ, số phát sinh tăng và giảm của TK 334 lần lượt là 150tr, 400tr và 350tr. Trình bày trên bảng cân đối kế toán:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phải trả người lao động (bên Tài sản): 200 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Phải trả người lao động (bên Tài sản): 100 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Phải trả người lao động (bên Nợ phải trả): 100 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Phải trả người lao động (bên Nợ phải trả): 200 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dư Có cuối kỳ TK 334 = 150 + 400 − 350 = 200 triệu, trình bày ở phần nợ phải trả.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-32",
+   "num": 32,
+   "question": "Nộp thuế TNDN bằng tiền gửi ngân hàng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 333 / Có TK 111: 5 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 112 / Có TK 333: 5 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 333 / Có TK 112: 5 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 111 / Có TK 333: 5 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Nộp thuế bằng TGNH: Nợ 333 / Có 112.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-33",
+   "num": 33,
+   "question": "Số dư bên nợ TK 331 tại cuối năm N là 100 triệu đồng. Trình bày ở phần:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không được trình bày trên bảng cân đối kế toán"
+    },
+    {
+     "key": "B",
+     "text": "Vốn chủ sở hữu thuộc Nguồn vốn"
+    },
+    {
+     "key": "C",
+     "text": "Tài sản"
+    },
+    {
+     "key": "D",
+     "text": "Nợ phải trả thuộc Nguồn vốn"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Số dư Nợ TK 331 là khoản ứng trước cho người bán, trình bày ở phần Tài sản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-34",
+   "num": 34,
+   "question": "Bán 20 máy giặt, đơn giá bán 30tr, giá vốn 25tr, chiết khấu thương mại 2%. Nhận định ĐÚNG:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Doanh thu thuần 588 triệu đồng, giá vốn 500 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Doanh thu thuần 600 triệu đồng, giá vốn 500 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Doanh thu thuần 600 triệu đồng, chi phí bán hàng 500 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Doanh thu thuần 588 triệu đồng, chi phí bán hàng 500 triệu đồng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Doanh thu 20 × 30 = 600; chiết khấu thương mại 2% = 12 ⇒ DT thuần 588 triệu; giá vốn 20 × 25 = 500 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-35",
+   "num": 35,
+   "question": "Cuối năm N, TK 421 có số dư bên nợ 200 triệu đồng. Trình bày:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trình bày số âm ở phần Tài sản"
+    },
+    {
+     "key": "B",
+     "text": "Trình bày số dương ở phần Nguồn vốn"
+    },
+    {
+     "key": "C",
+     "text": "Trình bày số âm ở phần Nguồn vốn"
+    },
+    {
+     "key": "D",
+     "text": "Trình bày số dương ở phần Tài sản"
+    }
+   ],
+   "answer": "C",
+   "explanation": "TK 421 dư Nợ là lỗ chưa xử lý, ghi số âm ở phần Nguồn vốn (vốn chủ sở hữu).",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-36",
+   "num": 36,
+   "question": "Chi phí vận chuyển hàng nhập kho thanh toán bằng tiền mặt 5 triệu đồng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 151 / Có TK 111: 5 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 156 / Có TK 111: 5 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 641 / Có TK 111: 5 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 111 / Có TK 156: 5 triệu đồng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Chi phí vận chuyển hàng nhập kho tính vào giá gốc: Nợ 156 / Có 111.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-37",
+   "num": 37,
+   "question": "Doanh nghiệp ứng trước tiền cho người bán bằng chuyển khoản 150 triệu đồng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tài sản tăng, Nguồn vốn tăng"
+    },
+    {
+     "key": "B",
+     "text": "Tài sản tăng, Tài sản giảm"
+    },
+    {
+     "key": "C",
+     "text": "Tài sản giảm, Nguồn vốn giảm"
+    },
+    {
+     "key": "D",
+     "text": "Nguồn vốn tăng, Nguồn vốn giảm"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ứng trước cho người bán: khoản trả trước người bán (TS) tăng, tiền gửi (TS) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-38",
+   "num": 38,
+   "question": "Mua hàng hoá nhập kho đã thanh toán bằng chuyển khoản 200 triệu đồng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tài sản tăng, Nguồn vốn tăng"
+    },
+    {
+     "key": "B",
+     "text": "Tài sản giảm, Nguồn vốn giảm"
+    },
+    {
+     "key": "C",
+     "text": "Tài sản tăng, Tài sản giảm"
+    },
+    {
+     "key": "D",
+     "text": "Nguồn vốn tăng, Nguồn vốn giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Mua hàng trả bằng chuyển khoản: hàng hóa (TS) tăng, tiền gửi (TS) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-39",
+   "num": 39,
+   "question": "Phát biểu nào sau đây là sai về Bảng cân đối kế toán?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Luôn có kết cấu hai phần: tài sản và nguồn vốn"
+    },
+    {
+     "key": "B",
+     "text": "Dùng để phản ánh chi tiết doanh thu trong kỳ"
+    },
+    {
+     "key": "C",
+     "text": "Phản ánh tình hình tài chính tại một thời điểm nhất định"
+    },
+    {
+     "key": "D",
+     "text": "Là cơ sở để đánh giá khả năng thanh toán"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Doanh thu được phản ánh trên BC KQHĐKD, không phải trên Bảng cân đối kế toán.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-40",
+   "num": 40,
+   "question": "Phát biểu nào không đúng về phiếu nhập kho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phiếu nhập kho không cần lưu trữ sau khi ghi sổ"
+    },
+    {
+     "key": "B",
+     "text": "Phiếu nhập kho là căn cứ dùng để ghi sổ kế toán"
+    },
+    {
+     "key": "C",
+     "text": "Phiếu nhập kho phải có chữ ký của thủ kho"
+    },
+    {
+     "key": "D",
+     "text": "Phiếu nhập kho phải có ngày tháng lập phiếu"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Chứng từ (phiếu nhập kho) phải được lưu trữ theo quy định sau khi ghi sổ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-41",
+   "num": 41,
+   "question": "Nhận định nào sau đây không đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tài khoản chi phí không có số dư"
+    },
+    {
+     "key": "B",
+     "text": "Tài khoản 131 có thể có số dư bên nợ hoặc số dư bên có"
+    },
+    {
+     "key": "C",
+     "text": "Tài khoản \"Hao mòn TSCĐ\" giống kết cấu tài khoản \"TSCĐ hữu hình\""
+    },
+    {
+     "key": "D",
+     "text": "Tài khoản doanh thu không có số dư"
+    }
+   ],
+   "answer": "C",
+   "explanation": "TK Hao mòn TSCĐ có kết cấu ngược với TK TSCĐ hữu hình (tăng ghi Có, dư Có).",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-42",
+   "num": 42,
+   "question": "Giá mua trên hoá đơn 20tr chưa thanh toán, phí vận chuyển 2tr trả bằng tiền mặt. Giá trị hàng nhập kho là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không có đáp án nào đúng"
+    },
+    {
+     "key": "B",
+     "text": "18 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "20 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "22 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Giá trị nhập kho = 20 + 2 = 22 triệu (chi phí vận chuyển tính vào giá gốc).",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-43",
+   "num": 43,
+   "question": "Ngày 01/12/20X1 xuất kho gửi đi bán, ngày 07/01/20X2 khách nhận hàng. Bút toán ngày 01/12/20X1:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 157: 80 triệu / Có TK 156: 80 triệu"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 632: 80 triệu / Có TK 156: 80 triệu"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 632: 80 triệu / Có TK 157: 80 triệu"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 157: 120 triệu / Có TK 156: 120 triệu"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Xuất kho gửi đi bán, khách chưa nhận: chỉ chuyển Nợ 157 / Có 156 theo giá vốn (80 triệu).",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-44",
+   "num": 44,
+   "question": "Giám đốc mượn tiền công ty mua xe đứng tên cá nhân. Ghi nhận là tài sản công ty vi phạm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên tắc thực thể kinh doanh"
+    },
+    {
+     "key": "B",
+     "text": "Nguyên tắc thận trọng"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên tắc hoạt động liên tục"
+    },
+    {
+     "key": "D",
+     "text": "Nguyên tắc trọng yếu"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Xe đứng tên cá nhân giám đốc không phải tài sản công ty – vi phạm khái niệm thực thể kinh doanh.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-45",
+   "num": 45,
+   "question": "Mua máy photocopy giá 32 triệu phục vụ in ấn. Ghi nhận là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Công cụ dụng cụ"
+    },
+    {
+     "key": "B",
+     "text": "Hàng hóa"
+    },
+    {
+     "key": "C",
+     "text": "Tài sản cố định vô hình"
+    },
+    {
+     "key": "D",
+     "text": "Tài sản cố định hữu hình"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Máy photocopy 32 triệu (≥ 30 triệu, dùng lâu dài) được ghi nhận là TSCĐ hữu hình.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-46",
+   "num": 46,
+   "question": "Dư Nợ TK 331_M là 30, dư Có TK 331 là 70. Vậy dư chi tiết TK 331_N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "100 bên Có"
+    },
+    {
+     "key": "B",
+     "text": "40 bên Nợ"
+    },
+    {
+     "key": "C",
+     "text": "100 bên Nợ"
+    },
+    {
+     "key": "D",
+     "text": "40 bên Có"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Số dư TK 331 tổng hợp = dư Có N − dư Nợ M ⇒ 70 = N − 30 ⇒ TK 331_N dư Có 100.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-47",
+   "num": 47,
+   "question": "Nguyên tắc áp dụng để xác định giá trị hàng hóa nhập kho là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên tắc giá gốc"
+    },
+    {
+     "key": "B",
+     "text": "Nguyên tắc kỳ kế toán"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên tắc thận trọng"
+    },
+    {
+     "key": "D",
+     "text": "Cơ sở kế toán dồn tích"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Hàng hóa nhập kho được xác định theo nguyên tắc giá gốc.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-48",
+   "num": 48,
+   "question": "Giá mua 100tr, chiết khấu 5%, vận chuyển 2tr. Bút toán ghi nhận:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 156: 97 triệu / Có TK 111: 97 triệu"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 156: 102 triệu / Có TK 111: 102 triệu"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 156: 100 triệu / Có TK 111: 100 triệu"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 156: 95 triệu / Có TK 111: 95 triệu"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Giá gốc = 100 − 5% × 100 (chiết khấu thương mại) + 2 = 97 triệu: Nợ 156 / Có 111: 97.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "de-103-49",
+   "num": 49,
+   "question": "Khoản mục được trình bày trên báo cáo kết quả hoạt động kinh doanh:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi phí phải trả"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí hoãn lại"
+    },
+    {
+     "key": "C",
+     "text": "Chi phí trả trước"
+    },
+    {
+     "key": "D",
+     "text": "Chi phí quản lý doanh nghiệp"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chi phí quản lý doanh nghiệp là chỉ tiêu trên BC KQHĐKD; ba khoản còn lại là khoản mục trên BCĐKT.",
+   "needsReview": false,
+   "incomplete": false
+  }
+ ]
+}

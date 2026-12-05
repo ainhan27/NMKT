@@ -1,0 +1,1629 @@
+{
+ "id": "thi-thu-1",
+ "title": "Thi thử 1",
+ "subtitle": "Đề thi thử 2026-2027",
+ "sourceTitle": "Đề số 1: thi thử 2026-2027",
+ "missingNotes": [],
+ "questions": [
+  {
+   "id": "thi-thu-1-1",
+   "num": 1,
+   "question": "Ban lãnh đạo quyết định thanh lý doanh nghiệp và kế hoạch này không có phương án thay thế thực tế. Hệ quả phù hợp nhất là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cơ sở hoạt động liên tục có thể không còn phù hợp và báo cáo phải lập trên cơ sở thích hợp khác, kèm thuyết minh"
+    },
+    {
+     "key": "B",
+     "text": "Tất cả tài sản tự động được ghi bằng không"
+    },
+    {
+     "key": "C",
+     "text": "Không cần lập báo cáo tài chính kỳ cuối"
+    },
+    {
+     "key": "D",
+     "text": "Vẫn bắt buộc sử dụng mọi ước tính như khi hoạt động bình thường"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Khi giả định hoạt động liên tục không còn phù hợp, BCTC phải lập trên cơ sở khác thích hợp và thuyết minh rõ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-2",
+   "num": 2,
+   "question": "Điểm khác biệt cốt lõi giữa kê khai thường xuyên và kiểm kê định kỳ trong quản trị hàng tồn kho theo slide là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kê khai thường xuyên theo dõi biến động tăng giảm trong kỳ; kiểm kê định kỳ xác định tồn cuối kỳ chủ yếu qua kiểm kê"
+    },
+    {
+     "key": "B",
+     "text": "Hai phương pháp hoàn toàn giống nhau về cách xác định tồn cuối kỳ"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm kê định kỳ không cần xác định giá vốn hàng bán"
+    },
+    {
+     "key": "D",
+     "text": "Kê khai thường xuyên không theo dõi hàng tồn kho; kiểm kê định kỳ theo dõi sau mọi nghiệp vụ"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kê khai thường xuyên theo dõi liên tục từng biến động nhập, xuất; kiểm kê định kỳ xác định tồn cuối kỳ qua kiểm kê rồi suy ra xuất.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-3",
+   "num": 3,
+   "question": "Định khoản nghiệp vụ kinh tế “Mua hàng hoá nhập kho chưa trả tiền cho người bán 100 triệu đồng”:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 331: 100 / Có TK 156: 100"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 156: 100 / Có TK 331: 100"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 156: 100 / Có TK 131: 100"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 131: 100 / Có TK 156: 100"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Mua hàng nhập kho chưa trả tiền: Nợ 156 / Có 331.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-4",
+   "num": 4,
+   "question": "Giao dịch nào sau đây không ảnh hưởng đến tổng giá trị tài sản hay nguồn vốn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chủ sở hữu rút vốn bằng chuyển khoản là 10 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Trả nợ 10 triệu đồng cho nhà cung cấp bằng tiền mặt"
+    },
+    {
+     "key": "C",
+     "text": "Mua hàng hoá chưa trả tiền cho người bán là 10 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Khách hàng trả nợ 10 triệu đồng bằng tiền gửi ngân hàng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Khách trả nợ bằng TGNH: tiền gửi tăng, phải thu giảm – tổng tài sản, nguồn vốn không đổi.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-5",
+   "num": 5,
+   "question": "Khi cộng Sổ Cái của một tài khoản, kế toán phát hiện tổng phát sinh bên Nợ và tổng phát sinh bên Có bằng nhau, nhưng số dư cuối kỳ lại khác 0. Kết luận nào hợp lý nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chắc chắn số dư cuối kỳ phải bằng 0."
+    },
+    {
+     "key": "B",
+     "text": "Chắc chắn Sổ Cái bị sai."
+    },
+    {
+     "key": "C",
+     "text": "Có thể xảy ra tùy thuộc vào số dư đầu kỳ và tính chất của tài khoản."
+    },
+    {
+     "key": "D",
+     "text": "Không thể có số dư đầu kỳ nếu phát sinh Nợ bằng phát sinh Có."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Phát sinh Nợ = phát sinh Có thì số dư cuối kỳ = số dư đầu kỳ, nên có thể khác 0.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-6",
+   "num": 6,
+   "question": "Một chứng từ kế toán có số tiền bằng số là 58.600.000 đồng, nhưng phần bằng chữ ghi “Năm mươi tám triệu đồng”. Kế toán nên xử lý thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ghi nhận 58 triệu đồng vì phần bằng chữ luôn được ưu tiên."
+    },
+    {
+     "key": "B",
+     "text": "Xác minh và sửa chữa chứng từ theo đúng quy định trước khi sử dụng làm căn cứ ghi sổ."
+    },
+    {
+     "key": "C",
+     "text": "Ưu tiên số tiền bằng chữ vì chữ có giá trị pháp lý cao hơn."
+    },
+    {
+     "key": "D",
+     "text": "Ưu tiên số tiền bằng số và bỏ qua phần bằng chữ."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Chứng từ có số tiền bằng số và bằng chữ không khớp là chưa hợp lệ, phải xác minh và sửa theo quy định trước khi ghi sổ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-7",
+   "num": 7,
+   "question": "Một khoản chi phí chỉ được tính vào giá gốc hàng mua khi đáp ứng đặc điểm nào phù hợp với nội dung slide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phát sinh ở bất kỳ bộ phận nào của doanh nghiệp"
+    },
+    {
+     "key": "B",
+     "text": "Liên quan trực tiếp đến quá trình mua sắm hàng hóa"
+    },
+    {
+     "key": "C",
+     "text": "Phục vụ quản lý chung sau khi hàng đã nhập kho"
+    },
+    {
+     "key": "D",
+     "text": "Phục vụ quảng cáo và tiêu thụ hàng hóa"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Chỉ chi phí liên quan trực tiếp đến việc mua hàng mới được tính vào giá gốc.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-8",
+   "num": 8,
+   "question": "Một lô hàng có giá mua 800 triệu đồng, chi phí vận chuyển trực tiếp 12 triệu đồng, thuế không hoàn lại 40 triệu đồng và chiết khấu thương mại 3% trên giá mua. Giá gốc lô hàng là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "876 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "812 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "852 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "828 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Giá gốc = 800 − 3% × 800 + 12 + 40 = 800 − 24 + 52 = 828 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-9",
+   "num": 9,
+   "question": "Một phiếu chi đã được lập và kế toán trưởng ký duyệt, nhưng người nhận tiền chưa ký vào phiếu. Về mặt chứng từ kế toán, nhận định nào chính xác nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có thể thay chữ ký người nhận bằng chữ ký của giám đốc."
+    },
+    {
+     "key": "B",
+     "text": "Phiếu chi không cần chữ ký người nhận nếu có chữ ký thủ quỹ."
+    },
+    {
+     "key": "C",
+     "text": "Chứng từ chưa hoàn tất đầy đủ yếu tố xác nhận nghiệp vụ do thiếu chữ ký của người nhận tiền."
+    },
+    {
+     "key": "D",
+     "text": "Phiếu chi hoàn toàn hợp lệ vì đã có kế toán trưởng ký."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Phiếu chi phải có chữ ký người nhận tiền; thiếu chữ ký này thì chứng từ chưa đầy đủ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-10",
+   "num": 10,
+   "question": "Một phiếu nhập kho đã được thủ kho ký xác nhận nhưng chưa có chữ ký của người giao hàng. Hàng hóa thực tế đã nhập kho và kế toán được yêu cầu ghi nhận ngay để kịp lập báo cáo cuối tháng. Phương án nào đúng nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hoàn thiện, kiểm tra tính hợp lệ của chứng từ theo quy trình trước khi sử dụng làm căn cứ ghi sổ."
+    },
+    {
+     "key": "B",
+     "text": "Ghi sổ theo phiếu nhập kho và bổ sung chữ ký sau."
+    },
+    {
+     "key": "C",
+     "text": "Ghi sổ ngay vì hàng đã thực tế nhập kho."
+    },
+    {
+     "key": "D",
+     "text": "Hủy phiếu nhập kho và lập lại vào tháng sau."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Chứng từ phải được hoàn thiện, kiểm tra tính hợp lệ trước khi làm căn cứ ghi sổ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-11",
+   "num": 11,
+   "question": "Nếu tỷ suất nợ của doanh nghiệp là 70% thì tỷ suất tự tài trợ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "100%"
+    },
+    {
+     "key": "B",
+     "text": "30%"
+    },
+    {
+     "key": "C",
+     "text": "Không có đáp án đúng"
+    },
+    {
+     "key": "D",
+     "text": "70%"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tỷ suất tự tài trợ = 1 − 70% = 30%.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-12",
+   "num": 12,
+   "question": "Ngày 01/10/N, doanh nghiệp trả 120 triệu đồng tiền thuê văn phòng cho 12 tháng. Khi lập báo cáo ngày 31/12/N, khoản chi phí thuê thuộc năm N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "120 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "10 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "90 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "30 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chi phí thuê thuộc năm N là 3 tháng (10–12): 120 × 3/12 = 30 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-13",
+   "num": 13,
+   "question": "Ngày 01/12/N, doanh nghiệp nhận 60 triệu đồng cho dịch vụ thực hiện đều trong 6 tháng, bắt đầu từ tháng 12. Đến 31/12/N, doanh thu được ghi nhận là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "60 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "50 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "10 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "0 đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Đến 31/12 mới thực hiện 1/6 dịch vụ: 60 / 6 = 10 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-14",
+   "num": 14,
+   "question": "Nghiệp vụ kinh tế “Chuyển khoản thanh toán tiền lãi vay cho ngân hàng 2 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "C",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, NV tăng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Trả lãi vay là chi phí: TS (tiền gửi) giảm, VCSH (thuộc NV) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-15",
+   "num": 15,
+   "question": "Nghiệp vụ kinh tế “Chuyển khoản thanh toán tiền lãi vay cho ngân hàng 2 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "C",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, NV tăng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Trả lãi vay là chi phí: TS (tiền gửi) giảm, VCSH (thuộc NV) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-16",
+   "num": 16,
+   "question": "Nghiệp vụ kinh tế “Doanh nghiệp ứng trước tiền cho người bán để mua NVL bằng chuyển khoản 150 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "D",
+     "text": "NV tăng, NV giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ứng trước cho người bán: khoản trả trước người bán (TS) tăng, tiền gửi (TS) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-17",
+   "num": 17,
+   "question": "Nghiệp vụ kinh tế “Doanh nghiệp ứng trước tiền cho người bán để mua NVL bằng chuyển khoản 50 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS giảm, NV giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ứng trước cho người bán: khoản trả trước người bán (TS) tăng, tiền gửi (TS) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-18",
+   "num": 18,
+   "question": "Nghiệp vụ kinh tế “Khách hàng ứng trước tiền cho DN để mua hàng hoá bằng chuyển khoản 100 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "B",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "D",
+     "text": "TS giảm, NV giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Khách ứng trước: tiền gửi (TS) tăng, nợ phải trả (NV) tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-19",
+   "num": 19,
+   "question": "Nghiệp vụ kinh tế “Khách hàng ứng trước tiền cho DN để mua hàng hoá bằng chuyển khoản 200 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "B",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, NV tăng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Khách ứng trước: tiền gửi (TS) tăng, nợ phải trả (NV) tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-20",
+   "num": 20,
+   "question": "Nghiệp vụ kinh tế “Mua máy móc thiết bị đã thanh toán bằng chuyển khoản 200 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "B",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "C",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, TS giảm"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Mua máy móc trả bằng chuyển khoản: TSCĐ (TS) tăng, tiền gửi (TS) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-21",
+   "num": 21,
+   "question": "Nghiệp vụ kinh tế “Nhận tiền lãi của ngân hàng về số tiền đã gửi bằng chuyển khoản 2 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "D",
+     "text": "TS giảm, NV giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Lãi tiền gửi là doanh thu tài chính: tiền gửi (TS) tăng, VCSH (NV) tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-22",
+   "num": 22,
+   "question": "Nghiệp vụ kinh tế “Nhận tiền lãi của ngân hàng về số tiền đã gửi bằng chuyển khoản 2 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "D",
+     "text": "NV tăng, NV giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Lãi tiền gửi là doanh thu tài chính: tiền gửi (TS) tăng, VCSH (NV) tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-23",
+   "num": 23,
+   "question": "Nghiệp vụ kinh tế “Nhập kho hàng hoá 50 triệu đồng, tiền hàng trừ vào số tiền đã ứng trước cho người bán” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "C",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, NV tăng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Hàng hóa (TS) tăng, khoản ứng trước cho người bán (TS) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-24",
+   "num": 24,
+   "question": "Nghiệp vụ kinh tế “Nhập kho hàng hoá 50 triệu đồng, tiền hàng trừ vào số tiền đã ứng trước cho người bán” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS tăng, TS giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "C",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS giảm, NV giảm"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Hàng hóa (TS) tăng, khoản ứng trước cho người bán (TS) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-25",
+   "num": 25,
+   "question": "Phát biểu nào sau đây đúng nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chứng từ điện tử không có giá trị pháp lý."
+    },
+    {
+     "key": "B",
+     "text": "Chỉ cần lập Bảng cân đối tài khoản, không cần Sổ Cái."
+    },
+    {
+     "key": "C",
+     "text": "Sổ chi tiết có thể thay thế Sổ Cái."
+    },
+    {
+     "key": "D",
+     "text": "Chứng từ kế toán là căn cứ ghi sổ; Sổ Nhật ký ghi theo thời gian; Sổ Cái ghi theo tài khoản; số liệu Sổ Cái và Sổ chi tiết phải đối chiếu khớp nhau."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chứng từ là căn cứ ghi sổ; Nhật ký ghi theo thời gian; Sổ Cái ghi theo tài khoản; Sổ Cái và sổ chi tiết phải khớp nhau.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-26",
+   "num": 26,
+   "question": "Phát biểu nào sau đây là KHÔNG đúng về chi phí?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi phí góp phần làm giảm vốn chủ sở hữu"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí phát sinh liên quan đến việc tăng một khoản Nợ phải trả"
+    },
+    {
+     "key": "C",
+     "text": "Chi phí phát sinh liên quan đến việc tăng một tài sản"
+    },
+    {
+     "key": "D",
+     "text": "Chi phí phát sinh liên quan đến việc khấu hao tài sản cố định"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chi phí làm giảm lợi ích kinh tế (giảm tài sản hoặc tăng nợ), không phải làm tăng tài sản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-27",
+   "num": 27,
+   "question": "Sau khi thực hiện bút toán điều chỉnh “Chi phí chờ phân bổ” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS sẽ giảm"
+    },
+    {
+     "key": "B",
+     "text": "Nợ phải trả sẽ giảm"
+    },
+    {
+     "key": "C",
+     "text": "TS sẽ tăng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ phải trả sẽ tăng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Phân bổ chi phí chờ phân bổ (trả trước): Nợ chi phí / Có 242 ⇒ tài sản giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-28",
+   "num": 28,
+   "question": "Sau khi thực hiện bút toán điều chỉnh “Chi phí dồn tích” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS sẽ tăng"
+    },
+    {
+     "key": "B",
+     "text": "Nợ phải trả sẽ giảm"
+    },
+    {
+     "key": "C",
+     "text": "Nợ phải trả sẽ tăng"
+    },
+    {
+     "key": "D",
+     "text": "TS sẽ giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chi phí dồn tích (chi phí phải trả): Nợ chi phí / Có nợ phải trả ⇒ nợ phải trả tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-29",
+   "num": 29,
+   "question": "Sau khi thực hiện bút toán điều chỉnh “Chi phí hoãn lại” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS sẽ tăng"
+    },
+    {
+     "key": "B",
+     "text": "TS sẽ giảm"
+    },
+    {
+     "key": "C",
+     "text": "Nợ phải trả sẽ tăng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ phải trả sẽ giảm"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Chi phí hoãn lại (trả trước) khi phân bổ làm tài sản giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-30",
+   "num": 30,
+   "question": "Sau khi thực hiện bút toán điều chỉnh “Doanh thu chờ phân bổ” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ phải trả sẽ tăng"
+    },
+    {
+     "key": "B",
+     "text": "TS sẽ tăng"
+    },
+    {
+     "key": "C",
+     "text": "TS sẽ giảm"
+    },
+    {
+     "key": "D",
+     "text": "Nợ phải trả sẽ giảm"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Doanh thu chờ phân bổ (nhận trước) khi ghi nhận: Nợ 3387 / Có 511 ⇒ nợ phải trả giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-31",
+   "num": 31,
+   "question": "Sau khi thực hiện bút toán điều chỉnh “Doanh thu hoãn lại” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ phải trả sẽ giảm"
+    },
+    {
+     "key": "B",
+     "text": "Nợ phải trả sẽ tăng"
+    },
+    {
+     "key": "C",
+     "text": "TS sẽ giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS sẽ tăng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Doanh thu hoãn lại khi ghi nhận: Nợ 3387 / Có 511 ⇒ nợ phải trả giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-32",
+   "num": 32,
+   "question": "Số dư của TK 214 – Hao mòn TSCĐ sẽ được trình bày trên Bảng cân đối kế toán như sau:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trình bày số âm ở phần Nguồn vốn"
+    },
+    {
+     "key": "B",
+     "text": "Trình bày số âm ở phần Tài sản"
+    },
+    {
+     "key": "C",
+     "text": "Trình bày số dương ở phần Nguồn vốn"
+    },
+    {
+     "key": "D",
+     "text": "Trình bày số dương ở phần Tài sản"
+    }
+   ],
+   "answer": "B",
+   "explanation": "TK 214 điều chỉnh giảm tài sản, ghi số âm ở phần Tài sản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-33",
+   "num": 33,
+   "question": "Số dư đầu kỳ, số phát sinh tăng và giảm lần lượt của TK 156 là 100 triệu, 50 triệu và 30 triệu đồng. Vậy khi lập Bảng cân đối kế toán cuối kỳ sẽ trình bày:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hàng hoá (bên phần Tài sản): 100 triệu"
+    },
+    {
+     "key": "B",
+     "text": "Hàng hoá (bên phần Tài sản): 80 triệu"
+    },
+    {
+     "key": "C",
+     "text": "Hàng hoá (bên phần Tài sản): 120 triệu"
+    },
+    {
+     "key": "D",
+     "text": "Hàng hoá (bên phần Nguồn vốn): 120 triệu"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Số dư cuối kỳ TK 156 = 100 + 50 − 30 = 120 triệu, trình bày ở phần Tài sản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-34",
+   "num": 34,
+   "question": "Tại ngày 01/01/N, Công ty A có tổng tài sản 40.000 triệu đồng, tổng nợ phải trả 30.000 triệu đồng. Trong năm N, nợ phải trả tăng thêm 10.000 triệu đồng, chủ sở hữu góp thêm 6.000 triệu đồng, doanh thu là 100.000 triệu đồng và chi phí là 80.000 triệu đồng. Tổng tài sản vào cuối năm N là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "64.000 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "66.000 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "46.000 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "76.000 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "VCSH đầu = 40.000 − 30.000 = 10.000; VCSH cuối = 10.000 + 6.000 + (100.000 − 80.000) = 36.000; Nợ cuối = 40.000 ⇒ Tài sản = 76.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-35",
+   "num": 35,
+   "question": "Tại ngày 1/1/N, tổng tài sản của công ty Bình An là 3.000 triệu đồng, Nợ phải trả là 900 triệu đồng. Trong năm N, công ty có doanh thu là 1.000 triệu đồng, chi phí là 650 triệu đồng, công ty đã chia cổ tức 200 triệu đồng. Vậy vốn chủ sở hữu của công ty Bình An tại ngày 31/12/N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "2.250 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "2.100 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "1.900 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "2.450 triệu đồng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "VCSH đầu = 3.000 − 900 = 2.100; cuối = 2.100 + (1.000 − 650) − 200 = 2.250 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-36",
+   "num": 36,
+   "question": "Tài sản ngắn hạn và nợ ngắn hạn của doanh nghiệp lần lượt là 250 triệu và 500 triệu đồng. Vậy chỉ số thanh toán hiện hành của doanh nghiệp là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "250"
+    },
+    {
+     "key": "B",
+     "text": "2,0"
+    },
+    {
+     "key": "C",
+     "text": "0,5"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chỉ số thanh toán hiện hành = 250 / 500 = 0,5.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-37",
+   "num": 37,
+   "question": "Theo dữ liệu ví dụ tháng 8: doanh thu được ghi nhận 180.000 + 210.000 + 90.000; giá vốn 120.000 + 140.000 + 60.000; chi phí bán hàng gồm lương 12.000, khoản trích 23,5% trên lương, dịch vụ 8.400, hao mòn 7.200; chi phí quản lý gồm lương 24.000, khoản trích 23,5%, dịch vụ 6.300, hao mòn 14.500, phân bổ CCDC 1.000. Thuế suất TNDN 20%. Lợi nhuận sau thuế là bao nhiêu? (đvt: 10.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "65.140"
+    },
+    {
+     "key": "B",
+     "text": "78.140"
+    },
+    {
+     "key": "C",
+     "text": "62.512"
+    },
+    {
+     "key": "D",
+     "text": "97.675"
+    }
+   ],
+   "answer": "C",
+   "explanation": "DT 480.000 − GV 320.000 = 160.000; CPBH = 12.000 + 2.820 + 8.400 + 7.200 = 30.420; CPQL = 24.000 + 5.640 + 6.300 + 14.500 + 1.000 = 51.440; LNTT = 78.140; LNST = 78.140 × 80% = 62.512.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-38",
+   "num": 38,
+   "question": "Theo Luật Kế toán, một chứng từ điện tử được coi là chứng từ kế toán khi:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chỉ cần có chữ ký điện tử của giám đốc."
+    },
+    {
+     "key": "B",
+     "text": "Chỉ cần được tạo lập bằng phần mềm kế toán."
+    },
+    {
+     "key": "C",
+     "text": "Được gửi qua email giữa bên mua và bên bán."
+    },
+    {
+     "key": "D",
+     "text": "Có các nội dung chủ yếu của chứng từ kế toán và được thể hiện dưới dạng dữ liệu điện tử đáp ứng yêu cầu pháp luật."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chứng từ điện tử phải có đủ nội dung chủ yếu của chứng từ và được thể hiện dưới dạng dữ liệu điện tử theo quy định.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-39",
+   "num": 39,
+   "question": "Theo phương pháp kiểm kê định kỳ, doanh nghiệp có tồn đầu kỳ 200 triệu đồng, hàng mua trong kỳ 900 triệu đồng và tồn cuối kỳ 250 triệu đồng. Doanh thu bán hàng 1.200 triệu đồng, khoản giảm trừ doanh thu bằng 5% doanh thu, chi phí bán hàng 100 triệu đồng và chi phí quản lý 80 triệu đồng. Lợi nhuận tiêu thụ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "290 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "130 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "90 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "110 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "GVHB = 200 + 900 − 250 = 850; DT thuần = 1.200 − 60 = 1.140; LN gộp = 290; LN tiêu thụ = 290 − 100 − 80 = 110 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-40",
+   "num": 40,
+   "question": "Trong phương thức chuyển hàng, doanh nghiệp đã xuất kho nhưng khách hàng chưa nhận hàng. Phát biểu nào phù hợp nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hàng thuộc sở hữu khách hàng ngay khi giao cho đơn vị vận chuyển"
+    },
+    {
+     "key": "B",
+     "text": "Phải ghi nhận ngay giá vốn và doanh thu"
+    },
+    {
+     "key": "C",
+     "text": "Hàng vẫn thuộc sở hữu bên bán và chưa đủ điều kiện xác định tiêu thụ"
+    },
+    {
+     "key": "D",
+     "text": "Doanh thu đã được ghi nhận vì hàng đã rời kho"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Khách chưa nhận hàng thì hàng vẫn thuộc sở hữu bên bán (TK 157), chưa được ghi nhận tiêu thụ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-41",
+   "num": 41,
+   "question": "Trong quy trình xác định kết quả tiêu thụ, nhóm tài khoản doanh thu và chi phí được kết chuyển về tài khoản nào để xác định kết quả kinh doanh?",
+   "options": [
+    {
+     "key": "A",
+     "text": "TK 156"
+    },
+    {
+     "key": "B",
+     "text": "TK 151"
+    },
+    {
+     "key": "C",
+     "text": "TK 331"
+    },
+    {
+     "key": "D",
+     "text": "TK 911"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Doanh thu và chi phí được kết chuyển về TK 911 để xác định kết quả kinh doanh.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-42",
+   "num": 42,
+   "question": "Báo cáo nào sau đây không phải là báo cáo tài chính?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Báo cáo kết quả hoạt động kinh doanh"
+    },
+    {
+     "key": "B",
+     "text": "Bảng cân đối tài khoản"
+    },
+    {
+     "key": "C",
+     "text": "Báo cáo lưu chuyển tiền tệ"
+    },
+    {
+     "key": "D",
+     "text": "Bảng cân đối kế toán"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Bảng cân đối tài khoản là bảng kiểm tra số liệu ghi sổ, không phải báo cáo tài chính.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-43",
+   "num": 43,
+   "question": "Các chỉ tiêu về doanh thu bán hàng, giá vốn hàng bán, chi phí bán hàng và chi phí quản lý doanh nghiệp trong kỳ lần lượt như sau: 500 triệu, 350 triệu, 50 triệu và 60 triệu. Vậy lợi nhuận thuần hoạt động kinh doanh của doanh nghiệp là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "40 triệu"
+    },
+    {
+     "key": "B",
+     "text": "100 triệu"
+    },
+    {
+     "key": "C",
+     "text": "500 triệu"
+    },
+    {
+     "key": "D",
+     "text": "150 triệu"
+    }
+   ],
+   "answer": "A",
+   "explanation": "LN thuần HĐKD = 500 − 350 − 50 − 60 = 40 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-44",
+   "num": 44,
+   "question": "Các chỉ tiêu về doanh thu bán hàng, giá vốn hàng bán, chi phí bán hàng và chi phí quản lý doanh nghiệp trong kỳ lần lượt như sau: 500 triệu, 350 triệu, 50 triệu và 60 triệu. Vậy lợi nhuận gộp hoạt động bán hàng (hoạt động tiêu thụ) của doanh nghiệp là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "150 triệu"
+    },
+    {
+     "key": "B",
+     "text": "500 triệu"
+    },
+    {
+     "key": "C",
+     "text": "40 triệu"
+    },
+    {
+     "key": "D",
+     "text": "100 triệu"
+    }
+   ],
+   "answer": "A",
+   "explanation": "LN gộp = 500 − 350 = 150 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-45",
+   "num": 45,
+   "question": "Chi phí vận chuyển hàng mua về kho và chi phí vận chuyển hàng đã bán đến nơi tiêu thụ được xử lý khác nhau như thế nào theo nội dung slide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả hai đều tính vào giá gốc hàng mua"
+    },
+    {
+     "key": "B",
+     "text": "Cả hai đều là chi phí quản lý doanh nghiệp"
+    },
+    {
+     "key": "C",
+     "text": "Chi phí vận chuyển hàng mua là chi phí bán hàng; chi phí vận chuyển hàng bán tính vào giá gốc"
+    },
+    {
+     "key": "D",
+     "text": "Chi phí vận chuyển hàng mua tính vào giá gốc; chi phí phục vụ tiêu thụ là chi phí bán hàng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Vận chuyển hàng mua tính vào giá gốc; vận chuyển hàng đi bán là chi phí bán hàng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-46",
+   "num": 46,
+   "question": "Công ty A mua một tài sản cố định. Hồ sơ gồm: hợp đồng mua bán, hóa đơn, chứng từ thanh toán và biên bản bàn giao. Tuy nhiên, biên bản bàn giao chỉ có chữ ký của bên bán, không có xác nhận của bên mua. Khi kiểm tra tính đầy đủ của hồ sơ, kết luận nào hợp lý nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hồ sơ chắc chắn hợp lệ vì đã có hóa đơn."
+    },
+    {
+     "key": "B",
+     "text": "Hồ sơ có dấu hiệu chưa đầy đủ căn cứ xác nhận việc tiếp nhận tài sản, cần bổ sung/hoàn thiện chứng từ phù hợp."
+    },
+    {
+     "key": "C",
+     "text": "Chỉ cần hợp đồng là đủ, các chứng từ khác không quan trọng."
+    },
+    {
+     "key": "D",
+     "text": "Có thể bỏ biên bản bàn giao vì chứng từ thanh toán đã chứng minh tài sản thuộc quyền sở hữu của công ty."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Biên bản bàn giao thiếu xác nhận bên mua thì chưa đủ căn cứ, cần bổ sung, hoàn thiện.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-47",
+   "num": 47,
+   "question": "Công ty An Khang có số liệu kế toán năm 202X như sau: Tài sản đầu năm: 600.000 triệu đồng; Tài sản cuối năm: 800.000 triệu đồng; Nợ phải trả đầu kỳ 450.000 triệu đồng; Nợ phải trả cuối kỳ 400.000 triệu đồng. Giả sử trong năm, chủ sở hữu của công ty không rút vốn cũng như không góp vốn thêm, công ty không phân phối lợi nhuận cho các cổ đông. Vậy lợi nhuận của công ty trong năm 202X là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "250.000"
+    },
+    {
+     "key": "B",
+     "text": "150.000"
+    },
+    {
+     "key": "C",
+     "text": "Đáp án khác"
+    },
+    {
+     "key": "D",
+     "text": "200.000"
+    }
+   ],
+   "answer": "A",
+   "explanation": "VCSH đầu = 600.000 − 450.000 = 150.000; cuối = 800.000 − 400.000 = 400.000 ⇒ lợi nhuận 250.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-48",
+   "num": 48,
+   "question": "Cuối tháng, số dư bên Nợ của TK 131 là 500 triệu đồng. Tuy nhiên, trong tổng số dư này có 80 triệu đồng khách hàng đã trả trước cho doanh nghiệp. Khi phân tích số liệu để trình bày trên báo cáo tài chính, nhận định nào đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cần phân loại riêng khoản người mua trả tiền trước, không được mặc nhiên coi toàn bộ số dư TK 131 là phải thu."
+    },
+    {
+     "key": "B",
+     "text": "Toàn bộ 500 triệu đồng đều là phải thu khách hàng."
+    },
+    {
+     "key": "C",
+     "text": "Phải kết chuyển toàn bộ 500 triệu đồng sang TK 511."
+    },
+    {
+     "key": "D",
+     "text": "80 triệu đồng phải được trình bày là khoản phải trả người bán."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Khoản người mua trả tiền trước phải trình bày riêng (nợ phải trả), không bù trừ vào phải thu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-49",
+   "num": 49,
+   "question": "Doanh nghiệp bán 100 sản phẩm, đơn giá 60.000 đồng/sản phẩm và chấp nhận giảm giá 2% cho toàn bộ lô hàng. Doanh thu thuần là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5.880.000 đồng"
+    },
+    {
+     "key": "B",
+     "text": "5.820.000 đồng"
+    },
+    {
+     "key": "C",
+     "text": "6.000.000 đồng"
+    },
+    {
+     "key": "D",
+     "text": "5.760.000 đồng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "DT thuần = 100 × 60.000 × 98% = 5.880.000 đồng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-50",
+   "num": 50,
+   "question": "Doanh nghiệp hoàn thành dịch vụ trị giá 80 triệu đồng trong tháng 12/N nhưng chưa lập hóa đơn và chưa thu tiền. Theo cơ sở dồn tích, ngày 31/12/N doanh nghiệp phải:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chờ đến khi lập hóa đơn mới ghi nhận mọi khoản mục"
+    },
+    {
+     "key": "B",
+     "text": "Chỉ ghi nhận tiền mặt 80 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Ghi nhận doanh thu 80 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Chỉ ghi nhận doanh thu, không ghi nhận tài sản"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Theo cơ sở dồn tích, dịch vụ đã hoàn thành thì ghi nhận doanh thu 80 triệu (kèm phải thu khách hàng).",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-51",
+   "num": 51,
+   "question": "Doanh nghiệp lập phiếu thu tiền khách hàng. Người lập phiếu và kế toán trưởng đã ký, thủ quỹ đã thu tiền nhưng chưa ký vào phiếu thu. Rủi ro lớn nhất của tình huống này là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không xác định được người chịu trách nhiệm về việc thu tiền thực tế."
+    },
+    {
+     "key": "B",
+     "text": "Doanh nghiệp không được ghi nhận doanh thu."
+    },
+    {
+     "key": "C",
+     "text": "Phiếu thu tự động trở thành chứng từ giả."
+    },
+    {
+     "key": "D",
+     "text": "Không xác định được khách hàng đã thanh toán hay chưa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Thủ quỹ chưa ký thì không xác định được người chịu trách nhiệm về việc thu tiền thực tế.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-52",
+   "num": 52,
+   "question": "Doanh nghiệp mua 300 sản phẩm A, đơn giá 100.000 đồng/sản phẩm, chưa thanh toán; cước vận chuyển 500.000 đồng và bốc dỡ 300.000 đồng trả bằng tiền mặt. Bộ bút toán nào phản ánh đúng giá gốc hàng mua?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 151: 30.800.000 / Có TK 331: 30.800.000"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 156: 30.800.000 / Có TK 331: 30.000.000, Có TK 111: 800.000"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 156: 30.000.000 / Có TK 331: 30.000.000; Nợ TK 641: 800.000 / Có TK 111: 800.000"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 632: 30.800.000 / Có TK 331: 30.000.000, Có TK 111: 800.000"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Giá gốc = 30.000.000 + 500.000 + 300.000 = 30.800.000: Nợ 156 / Có 331: 30.000.000, Có 111: 800.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-53",
+   "num": 53,
+   "question": "Doanh nghiệp mua 500 sản phẩm, đơn giá 200.000 đồng/sản phẩm, chi phí vận chuyển 5 triệu đồng, được chiết khấu thương mại 4% trên giá mua. Toàn bộ chi phí được phân bổ đều cho 500 sản phẩm. Nếu đã bán 320 sản phẩm, giá vốn của 320 sản phẩm là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "61,44 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "67,20 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "64,64 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "64,00 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tổng giá gốc = 500 × 200.000 × 96% + 5.000.000 = 101.000.000 ⇒ 202.000/sp; 320 sp × 202.000 = 64,64 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-54",
+   "num": 54,
+   "question": "Doanh nghiệp mua máy với giá niêm yết 500 triệu đồng, được chiết khấu thương mại 50 triệu đồng; chi phí vận chuyển 15 triệu đồng, và chi phí đào tạo nhân viên 8 triệu đồng. Giá gốc của máy là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "520 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "450 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "478 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "470 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Giá gốc = giá mua − chiết khấu + chi phí vận chuyển = 500 − 50 + 15 = 465 (chi phí đào tạo không tính vào giá gốc). Số 465 không có trong các phương án; D (470) là phương án gần nhất, có thể đề in sai số liệu.",
+   "needsReview": true,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-55",
+   "num": 55,
+   "question": "Doanh nghiệp muốn rút ngắn thời gian luân chuyển chứng từ. Kế toán trưởng đề xuất: “Sau khi chứng từ được lập, có thể chuyển thẳng cho kế toán ghi sổ, còn khâu kiểm tra và phê duyệt thực hiện sau để tránh chậm tiến độ.” Đánh giá nào sau đây chính xác nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không phù hợp vì kiểm tra, phê duyệt và ghi sổ phải được tổ chức theo trình tự kiểm soát thích hợp, tránh ghi nhận nghiệp vụ khi chứng từ chưa đủ căn cứ."
+    },
+    {
+     "key": "B",
+     "text": "Đúng nếu chứng từ có giá trị nhỏ."
+    },
+    {
+     "key": "C",
+     "text": "Đúng, vì ghi sổ kế toán quan trọng hơn kiểm tra chứng từ."
+    },
+    {
+     "key": "D",
+     "text": "Không phù hợp chỉ vì mọi chứng từ bắt buộc phải được giám đốc ký."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Chứng từ phải được kiểm tra, phê duyệt theo trình tự kiểm soát trước khi ghi sổ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-56",
+   "num": 56,
+   "question": "Doanh nghiệp thay đổi phương pháp kế toán vì phương pháp mới cung cấp thông tin đáng tin cậy và thích hợp hơn. Việc thay đổi này:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Luôn bị cấm vì nguyên tắc nhất quán không cho phép bất kỳ thay đổi nào"
+    },
+    {
+     "key": "B",
+     "text": "Có thể chấp nhận nếu được áp dụng và thuyết minh theo quy định, kể cả ảnh hưởng của thay đổi"
+    },
+    {
+     "key": "C",
+     "text": "Chỉ được thực hiện khi làm tăng lợi nhuận"
+    },
+    {
+     "key": "D",
+     "text": "Được phép nhưng không cần nêu lý do hoặc ảnh hưởng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Được thay đổi phương pháp kế toán khi có lý do chính đáng, nhưng phải thuyết minh lý do và ảnh hưởng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-57",
+   "num": 57,
+   "question": "Doanh nghiệp xuất kho hàng hóa gửi đi bán, giá vốn 60.000; sau đó khách hàng nhận hàng, chấp nhận thanh toán 90.000 vào tháng sau. Chuỗi bút toán nào phù hợp? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khi gửi: Nợ TK 157: 90.000 / Có TK 511: 90.000; khi chấp nhận: Nợ TK 632: 60.000 / Có TK 156: 60.000"
+    },
+    {
+     "key": "B",
+     "text": "Khi gửi: Nợ TK 632: 60.000 / Có TK 156: 60.000; khi chấp nhận: Nợ TK 131: 90.000 / Có TK 511: 90.000"
+    },
+    {
+     "key": "C",
+     "text": "Khi gửi: Nợ TK 157: 60.000 / Có TK 156: 60.000; khi chấp nhận: Nợ TK 131: 90.000 / Có TK 511: 90.000; Nợ TK 632: 60.000 / Có TK 157: 60.000"
+    },
+    {
+     "key": "D",
+     "text": "Khi gửi: Nợ TK 131: 90.000 / Có TK 511: 90.000; Nợ TK 632: 60.000 / Có TK 156: 60.000"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Khi gửi: Nợ 157 / Có 156; khi khách chấp nhận: ghi doanh thu Nợ 131 / Có 511 và giá vốn Nợ 632 / Có 157.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-58",
+   "num": 58,
+   "question": "Đầu kỳ, tổng tài sản của doanh nghiệp là 800 triệu, nợ phải trả là 300 triệu. Vốn chủ sở hữu của doanh nghiệp ở cuối kỳ là 600 triệu, vậy lợi nhuận trong kỳ là bao nhiêu (biết rằng trong kỳ có rút bớt vốn 50 triệu)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "50 triệu"
+    },
+    {
+     "key": "B",
+     "text": "150 triệu"
+    },
+    {
+     "key": "C",
+     "text": "Không có phương án nào đúng"
+    },
+    {
+     "key": "D",
+     "text": "100 triệu"
+    }
+   ],
+   "answer": "B",
+   "explanation": "VCSH đầu = 800 − 300 = 500; lợi nhuận = 600 − 500 + 50 (rút vốn) = 150 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-59",
+   "num": 59,
+   "question": "Đầu kỳ, tổng tài sản của doanh nghiệp ngoại trừ giá trị hao mòn TSCĐ luỹ kế là 800 triệu, nợ phải trả là 300 triệu, vốn chủ sở hữu là 400 triệu, vậy giá trị hao mòn TSCĐ luỹ kế là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "100 triệu"
+    },
+    {
+     "key": "B",
+     "text": "200 triệu"
+    },
+    {
+     "key": "C",
+     "text": "– 100 triệu"
+    },
+    {
+     "key": "D",
+     "text": "Không có phương án nào đúng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tổng nguồn vốn = 300 + 400 = 700 ⇒ hao mòn lũy kế = 800 − 700 = 100 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-1-60",
+   "num": 60,
+   "question": "Điểm khác biệt cơ bản giữa chi phí thời kỳ và chi phí vốn hóa là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả hai đều được phân bổ dần trong nhiều kỳ kế toán"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí thời kỳ ảnh hưởng trực tiếp đến báo cáo kết quả kinh doanh kỳ hiện tại, còn chi phí vốn hóa được ghi nhận vào tài sản và phân bổ dần"
+    },
+    {
+     "key": "C",
+     "text": "Chi phí thời kỳ chỉ phát sinh trong hoạt động sản xuất, còn chi phí vốn hóa thì không"
+    },
+    {
+     "key": "D",
+     "text": "Chi phí vốn hóa được ghi nhận trực tiếp vào chi phí trong kỳ, còn chi phí thời kỳ thì không"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Chi phí thời kỳ ghi ngay vào BC KQKD kỳ hiện tại; chi phí vốn hóa ghi vào tài sản rồi phân bổ dần.",
+   "needsReview": false,
+   "incomplete": false
+  }
+ ]
+}

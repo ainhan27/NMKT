@@ -1,0 +1,1629 @@
+{
+ "id": "thi-thu-3",
+ "title": "Thi thử 3",
+ "subtitle": "Đề thi thử 2026-2027",
+ "sourceTitle": "Đề số 3: thi thử 2026-2027",
+ "missingNotes": [],
+ "questions": [
+  {
+   "id": "thi-thu-3-1",
+   "num": 1,
+   "question": "100 chiếc hàng P có giá gốc 1.764 nghìn đồng/chiếc được xuất gửi bán. Tổng giá vốn của số hàng gửi bán là bao nhiêu? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "196.000"
+    },
+    {
+     "key": "B",
+     "text": "180.000"
+    },
+    {
+     "key": "C",
+     "text": "176.400"
+    },
+    {
+     "key": "D",
+     "text": "200.000"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tổng giá vốn hàng gửi bán = 100 × 1.764 = 176.400.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-2",
+   "num": 2,
+   "question": "Hàng P có giá mua 1.800 nghìn đồng/chiếc và được hưởng chiết khấu thương mại 2%. Giá gốc một chiếc hàng P, chưa xét chi phí khác, là bao nhiêu? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.744"
+    },
+    {
+     "key": "B",
+     "text": "1.764"
+    },
+    {
+     "key": "C",
+     "text": "1.800"
+    },
+    {
+     "key": "D",
+     "text": "1.836"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Giá gốc = 1.800 × (1 − 2%) = 1.764.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-3",
+   "num": 3,
+   "question": "Kế toán lập Bảng cân đối tài khoản dựa vào:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sổ Nhật ký chung"
+    },
+    {
+     "key": "B",
+     "text": "Tất cả chứng từ gốc"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả các Sổ chi tiết"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các Sổ Cái"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Bảng cân đối tài khoản lập từ số liệu (số dư, phát sinh) của tất cả các Sổ Cái.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-4",
+   "num": 4,
+   "question": "Khái niệm “thực thể kinh doanh” có ý nghĩa quan trọng nhất ở chỗ:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tách biệt rõ ràng tài sản, nợ phải trả và kết quả hoạt động của doanh nghiệp với tài sản, nợ phải trả cá nhân của chủ sở hữu, từ đó đảm bảo thông tin kế toán phản ánh đúng thực trạng của thực thể."
+    },
+    {
+     "key": "B",
+     "text": "Chỉ áp dụng đối với công ty cổ phần, không áp dụng với doanh nghiệp tư nhân."
+    },
+    {
+     "key": "C",
+     "text": "Yêu cầu mọi giao dịch của chủ sở hữu đều phải được ghi nhận trong sổ sách doanh nghiệp."
+    },
+    {
+     "key": "D",
+     "text": "Cho phép doanh nghiệp ghi nhận tài sản cá nhân của chủ sở hữu vào bảng cân đối kế toán."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Thực thể kinh doanh tách biệt tài sản, nợ, kết quả của doanh nghiệp với tài sản, nợ cá nhân của chủ sở hữu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-5",
+   "num": 5,
+   "question": "Lãi gộp trong kỳ là 500 triệu, giá vốn hàng bán là 200 triệu. Doanh thu bán hàng và cung cấp dịch vụ trong kỳ là (trong kỳ không phát sinh các khoản giảm trừ doanh thu):",
+   "options": [
+    {
+     "key": "A",
+     "text": "700 triệu"
+    },
+    {
+     "key": "B",
+     "text": "300 triệu"
+    },
+    {
+     "key": "C",
+     "text": "500 triệu"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án nào đúng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Doanh thu = Lãi gộp + Giá vốn = 500 + 200 = 700 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-6",
+   "num": 6,
+   "question": "Lợi nhuận gộp của hoạt động bán hàng và cung cấp dịch vụ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Doanh thu bán hàng và CCDV trừ đi các khoản giảm trừ doanh thu"
+    },
+    {
+     "key": "B",
+     "text": "Doanh thu thuần của hoạt động bán hàng và CCDV trừ đi giá vốn hàng bán"
+    },
+    {
+     "key": "C",
+     "text": "Lợi nhuận thuần của hoạt động kinh doanh"
+    },
+    {
+     "key": "D",
+     "text": "Doanh thu thuần của hoạt động bán hàng và cung cấp dịch vụ"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Lợi nhuận gộp = Doanh thu thuần − Giá vốn hàng bán.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-7",
+   "num": 7,
+   "question": "Một doanh nghiệp lập Bảng cân đối tài khoản có tổng số dư đầu kỳ Nợ = Có và tổng phát sinh Nợ = Có, nhưng tổng số dư cuối kỳ Nợ khác tổng số dư cuối kỳ Có. Nhận định phù hợp nhất là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có thể chấp nhận vì chỉ cần tổng phát sinh Nợ và Có bằng nhau."
+    },
+    {
+     "key": "B",
+     "text": "Chỉ cần điều chỉnh một bên của bảng cho bằng nhau."
+    },
+    {
+     "key": "C",
+     "text": "Không ảnh hưởng đến độ tin cậy của sổ kế toán vì số dư cuối kỳ chỉ mang tính tham khảo."
+    },
+    {
+     "key": "D",
+     "text": "Quá trình ghi chép hoặc tổng hợp số dư cuối kỳ có sai sót và cần kiểm tra lại."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Số dư đầu kỳ và phát sinh đều cân mà số dư cuối kỳ lệch ⇒ có sai sót khi tính, tổng hợp số dư cuối kỳ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-8",
+   "num": 8,
+   "question": "Mua hàng hoá nhập kho chưa thanh toán tiền 30 triệu; mua hàng hoá nhập kho đã thanh toán bằng chuyển khoản 70 triệu. Sau các nghiệp vụ kinh tế trên, tổng tài sản của đơn vị sẽ tăng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "40 triệu"
+    },
+    {
+     "key": "B",
+     "text": "70 triệu"
+    },
+    {
+     "key": "C",
+     "text": "100 triệu"
+    },
+    {
+     "key": "D",
+     "text": "30 triệu"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hàng tăng 100, tiền gửi giảm 70 ⇒ tổng tài sản tăng 30 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-9",
+   "num": 9,
+   "question": "Nếu không thực hiện bút toán điều chỉnh “Chi phí chờ phân bổ” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, CP tăng và VCSH tăng"
+    },
+    {
+     "key": "B",
+     "text": "TS giảm, CP giảm và VCSH tăng"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, CP giảm và VCSH tăng"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, CP giảm và VCSH giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Không phân bổ chi phí chờ phân bổ: tài sản (242) bị ghi cao, chi phí bị ghi thấp, lợi nhuận và VCSH bị ghi cao.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-10",
+   "num": 10,
+   "question": "Nếu không thực hiện bút toán điều chỉnh “Chi phí hoãn lại” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, CP tăng và VCSH tăng"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, CP giảm và VCSH giảm"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, CP giảm và VCSH tăng"
+    },
+    {
+     "key": "D",
+     "text": "TS giảm, CP giảm và VCSH tăng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Không phân bổ chi phí hoãn lại: tài sản bị ghi cao, chi phí bị ghi thấp, VCSH bị ghi cao.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-11",
+   "num": 11,
+   "question": "Nếu không thực hiện bút toán điều chỉnh “Doanh thu chờ phân bổ” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "NPT giảm, DT tăng và VCSH tăng"
+    },
+    {
+     "key": "B",
+     "text": "NPT giảm, DT tăng và VCSH giảm"
+    },
+    {
+     "key": "C",
+     "text": "NPT tăng, DT giảm và VCSH giảm"
+    },
+    {
+     "key": "D",
+     "text": "NPT tăng, DT giảm và VCSH tăng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Không ghi nhận doanh thu chờ phân bổ đã thực hiện: nợ phải trả (3387) bị ghi cao, doanh thu và VCSH bị ghi thấp.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-12",
+   "num": 12,
+   "question": "Nếu không thực hiện bút toán điều chỉnh “Doanh thu dồn tích” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, DT giảm và VCSH giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS giảm, DT tăng và VCSH tăng"
+    },
+    {
+     "key": "C",
+     "text": "TS tăng, DT giảm và VCSH giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, DT giảm và VCSH tăng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Không ghi doanh thu dồn tích: phải thu (tài sản), doanh thu và VCSH đều bị ghi thấp.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-13",
+   "num": 13,
+   "question": "Nếu không thực hiện bút toán điều chỉnh “Doanh thu hoãn lại” thì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "NPT tăng, DT giảm và VCSH tăng"
+    },
+    {
+     "key": "B",
+     "text": "NPT tăng, DT giảm và VCSH giảm"
+    },
+    {
+     "key": "C",
+     "text": "NPT giảm, DT tăng và VCSH giảm"
+    },
+    {
+     "key": "D",
+     "text": "NPT giảm, DT tăng và VCSH tăng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Không ghi nhận doanh thu hoãn lại đã thực hiện: nợ phải trả bị ghi cao, doanh thu và VCSH bị ghi thấp.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-14",
+   "num": 14,
+   "question": "Nghiệp vụ kinh tế “Rút tiền gửi ngân hàng về nhập quỹ tiền mặt 20 triệu” sẽ ghi:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sổ Nhật ký chung"
+    },
+    {
+     "key": "B",
+     "text": "Sổ Nhật ký chung, Sổ Cái TK 111"
+    },
+    {
+     "key": "C",
+     "text": "Sổ Nhật ký chung, Sổ Cái TK 112"
+    },
+    {
+     "key": "D",
+     "text": "Sổ Nhật ký chung, Sổ Cái TK 111 và Sổ Cái TK 112"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Nợ 111 / Có 112 ⇒ ghi Nhật ký chung, Sổ Cái TK 111 và Sổ Cái TK 112.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-15",
+   "num": 15,
+   "question": "Nghiệp vụ kinh tế phát sinh “Chuyển khoản 50 triệu để ứng trước tiền mua hàng cho người bán” được kế toán ghi vào sổ Nhật ký chung. Sau đó, số liệu từ Nhật ký chung được chuyển vào Sổ Cái TK 331 như sau:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ở cột “Số hiệu TK đối ứng” ghi 112, cột “Số tiền Có” ghi 50.000.000"
+    },
+    {
+     "key": "B",
+     "text": "Ở cột “Số hiệu TK đối ứng” ghi 331, cột “Số tiền Nợ” ghi 50.000.000"
+    },
+    {
+     "key": "C",
+     "text": "Ở cột “Số hiệu TK đối ứng” ghi 331, cột “Số tiền Có” ghi 50.000.000"
+    },
+    {
+     "key": "D",
+     "text": "Ở cột “Số hiệu TK đối ứng” ghi 112, cột “Số tiền Nợ” ghi 50.000.000"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Định khoản Nợ 331 / Có 112: trên Sổ Cái TK 331 ghi TK đối ứng 112, số tiền bên Nợ 50.000.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-16",
+   "num": 16,
+   "question": "Nguyên tắc giá gốc có ưu điểm lớn nhất là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Luôn phản ánh đúng giá trị thị trường hiện tại của tài sản."
+    },
+    {
+     "key": "B",
+     "text": "Phản ánh tốt nhất khả năng tạo ra lợi ích kinh tế trong tương lai của tài sản."
+    },
+    {
+     "key": "C",
+     "text": "Cung cấp thông tin khách quan, có thể kiểm chứng được dựa trên bằng chứng giao dịch thực tế, giảm thiểu sự chủ quan trong việc định giá."
+    },
+    {
+     "key": "D",
+     "text": "Cho phép điều chỉnh giá trị tài sản theo lạm phát một cách linh hoạt."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Giá gốc dựa trên giao dịch thực tế nên khách quan, kiểm chứng được.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-17",
+   "num": 17,
+   "question": "Nguyên tắc giá gốc quy định tài sản được ghi nhận ban đầu theo:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giá trị hiện tại của các dòng tiền tương lai."
+    },
+    {
+     "key": "B",
+     "text": "Giá trị tại thời điểm mua hoặc hình thành tài sản (giá gốc lịch sử)."
+    },
+    {
+     "key": "C",
+     "text": "Giá trị thanh lý ước tính."
+    },
+    {
+     "key": "D",
+     "text": "Giá thị trường tại thời điểm lập báo cáo."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tài sản ghi nhận ban đầu theo giá gốc tại thời điểm mua hoặc hình thành.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-18",
+   "num": 18,
+   "question": "Nguyên tắc phù hợp yêu cầu:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi phí phải được ghi nhận trong cùng kỳ với doanh thu mà chi phí đó đã góp phần tạo ra, nhằm xác định đúng kết quả kinh doanh của kỳ."
+    },
+    {
+     "key": "B",
+     "text": "Chỉ ghi nhận chi phí khi đã chi tiền."
+    },
+    {
+     "key": "C",
+     "text": "Doanh thu và chi phí phải luôn bằng nhau."
+    },
+    {
+     "key": "D",
+     "text": "Mọi chi phí phát sinh trong kỳ đều phải được ghi nhận ngay, bất kể liên quan đến doanh thu nào."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Nguyên tắc phù hợp: chi phí ghi nhận cùng kỳ với doanh thu mà nó tạo ra.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-19",
+   "num": 19,
+   "question": "Những sai sót nào sau đây có thể làm mất đi tính cân bằng của Bảng cân đối tài khoản?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bỏ sót nghiệp vụ kinh tế phát sinh trong kỳ"
+    },
+    {
+     "key": "B",
+     "text": "Ghi một nghiệp vụ kinh tế hai lần vào sổ kế toán"
+    },
+    {
+     "key": "C",
+     "text": "Ghi đúng quan hệ đối ứng kế toán giữa hai đối tượng kế toán nhưng số tiền khác nhau"
+    },
+    {
+     "key": "D",
+     "text": "Ghi sai quan hệ đối ứng kế toán giữa hai đối tượng kế toán nhưng số tiền bằng nhau"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ghi số tiền Nợ khác số tiền Có làm bảng mất cân; bỏ sót, ghi trùng hay ghi sai đối ứng (cùng số tiền) vẫn cân.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-20",
+   "num": 20,
+   "question": "Những sai sót nào sau đây có thể làm mất đi tính cân bằng của Bảng cân đối tài khoản?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nghiệp vụ mua hàng chưa thanh toán với số tiền 10 triệu đồng được kế toán định khoản là Nợ TK 331: 10 triệu đồng và Có TK 156: 10 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Nghiệp vụ mua hàng chưa thanh toán với số tiền 10 triệu đồng được kế toán định khoản là Nợ TK 156: 10 triệu đồng và Có TK 331: 100 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Kế toán quên ghi sổ một nghiệp vụ mua hàng chưa thanh toán với số tiền 10 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Một nghiệp vụ mua hàng chưa thanh toán với số tiền 10 triệu đồng được ghi sổ 2 lần"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ghi Nợ 10 nhưng Có 100 làm lệch tổng phát sinh Nợ và Có; các trường hợp còn lại vẫn cân.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-21",
+   "num": 21,
+   "question": "Phát biểu nào sau đây về cân bằng kế toán là sai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mọi giao dịch đều ảnh hưởng đến ít nhất 2 đối tượng trong cân bằng kế toán"
+    },
+    {
+     "key": "B",
+     "text": "Tổng tài sản luôn bằng tổng nợ và vốn chủ sở hữu"
+    },
+    {
+     "key": "C",
+     "text": "Khi tài sản tăng, nợ hoặc vốn chủ sở hữu cũng phải tăng"
+    },
+    {
+     "key": "D",
+     "text": "Chỉ những giao dịch liên quan đến tiền mới làm thay đổi cân bằng kế toán"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Giao dịch không dùng tiền (mua chịu, khấu hao…) vẫn làm thay đổi các yếu tố của cân bằng kế toán, nên D sai. (Câu C cũng không chính xác tuyệt đối vì có nghiệp vụ TS tăng – TS giảm.)",
+   "needsReview": true,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-22",
+   "num": 22,
+   "question": "Phát biểu nào sau đây về mối quan hệ giữa sổ chi tiết và sổ cái là không đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mối quan hệ giữa sổ chi tiết và sổ cái là xuất phát từ mối quan hệ giữa kế toán tổng hợp và kế toán chi tiết"
+    },
+    {
+     "key": "B",
+     "text": "Chỉ có tổng cộng số dư đầu kỳ và số dư cuối kỳ ở các sổ chi tiết mới bằng số dư đầu kỳ và số dư cuối kỳ ở sổ cái tương ứng"
+    },
+    {
+     "key": "C",
+     "text": "Số liệu tổng cộng ở các sổ chi tiết phải bằng số liệu ở sổ cái tương ứng"
+    },
+    {
+     "key": "D",
+     "text": "Sổ chi tiết là giải thích cho số liệu phản ánh ở sổ cái"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Không chỉ số dư mà cả số phát sinh của các sổ chi tiết cộng lại cũng phải bằng Sổ Cái.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-23",
+   "num": 23,
+   "question": "Phát biểu nào sau đây về tài sản là sai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mọi tài sản đều phải có khả năng đem lại lợi ích kinh tế trong tương lai"
+    },
+    {
+     "key": "B",
+     "text": "Tài sản có thể là hữu hình hoặc vô hình"
+    },
+    {
+     "key": "C",
+     "text": "Tài sản phải thuộc quyền kiểm soát của đơn vị"
+    },
+    {
+     "key": "D",
+     "text": "Tài sản chỉ được ghi nhận khi đơn vị đã thanh toán đủ tiền"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tài sản được ghi nhận khi đơn vị kiểm soát, không cần đã thanh toán đủ (vd: mua chịu).",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-24",
+   "num": 24,
+   "question": "Phát biểu nào sau đây về vốn chủ sở hữu là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lợi nhuận tạo ra trong năm ảnh hưởng đến vốn chủ sở hữu"
+    },
+    {
+     "key": "B",
+     "text": "Vốn chủ sở hữu luôn lớn hơn tổng nợ phải trả"
+    },
+    {
+     "key": "C",
+     "text": "Vốn chủ sở hữu chỉ thay đổi khi doanh nghiệp phát hành cổ phiếu"
+    },
+    {
+     "key": "D",
+     "text": "Vốn chủ sở hữu bằng tổng doanh thu trừ chi phí"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Lợi nhuận trong năm làm thay đổi (tăng/giảm) vốn chủ sở hữu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-25",
+   "num": 25,
+   "question": "Số dư chi tiết của TK 131_A là 50 bên Nợ, số dư chi tiết của TK 131_B là 70 bên Có. Vậy số dư của TK 131 là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "120 bên Nợ"
+    },
+    {
+     "key": "B",
+     "text": "20 bên Nợ"
+    },
+    {
+     "key": "C",
+     "text": "120 bên Có"
+    },
+    {
+     "key": "D",
+     "text": "20 bên Có"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Số dư TK 131 = 50 (Nợ) − 70 (Có) ⇒ dư Có 20.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-26",
+   "num": 26,
+   "question": "Số dư chi tiết của TK 131_A là 50 bên Nợ, số dư chi tiết của TK 131_B là 70 bên Có. Vậy nợ phải thu của khách hàng là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "20"
+    },
+    {
+     "key": "B",
+     "text": "70"
+    },
+    {
+     "key": "C",
+     "text": "50"
+    },
+    {
+     "key": "D",
+     "text": "120"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Phải thu khách hàng = số dư Nợ chi tiết của A = 50.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-27",
+   "num": 27,
+   "question": "Số dư chi tiết của TK 131_A là 50 bên Nợ, số dư chi tiết của TK 131_B là 70 bên Có. Vậy nợ phải trả cho khách hàng là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "50"
+    },
+    {
+     "key": "B",
+     "text": "120"
+    },
+    {
+     "key": "C",
+     "text": "70"
+    },
+    {
+     "key": "D",
+     "text": "20"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Phải trả khách hàng (người mua trả trước) = số dư Có chi tiết của B = 70.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-28",
+   "num": 28,
+   "question": "Số dư chi tiết của TK 131_A là 50 bên Nợ, số dư của TK 131 là 70 bên Có. Vậy số dư chi tiết của TK 131_B là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "20 bên Có"
+    },
+    {
+     "key": "B",
+     "text": "20 bên Nợ"
+    },
+    {
+     "key": "C",
+     "text": "120 bên Có"
+    },
+    {
+     "key": "D",
+     "text": "120 bên Nợ"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dư Có tổng hợp 70 = dư Có B − dư Nợ A (50) ⇒ TK 131_B dư Có 120.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-29",
+   "num": 29,
+   "question": "Số dư chi tiết của TK 331_M là 50 bên Nợ, số dư chi tiết của TK 331_N là 70 bên Có. Vậy số dư của TK 331 là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "120 bên Có"
+    },
+    {
+     "key": "B",
+     "text": "20 bên Có"
+    },
+    {
+     "key": "C",
+     "text": "20 bên Nợ"
+    },
+    {
+     "key": "D",
+     "text": "120 bên Nợ"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Số dư TK 331 = 70 (Có) − 50 (Nợ) ⇒ dư Có 20.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-30",
+   "num": 30,
+   "question": "Số dư chi tiết của TK 331_M là 50 bên Nợ, số dư chi tiết của TK 331_N là 70 bên Có. Vậy nợ phải trả cho người bán là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "70"
+    },
+    {
+     "key": "B",
+     "text": "50"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "120"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Nợ phải trả người bán = số dư Có chi tiết của N = 70.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-31",
+   "num": 31,
+   "question": "Số dư chi tiết của TK 331_M là 50 bên Nợ, số dư chi tiết của TK 331_N là 70 bên Có. Vậy nợ phải thu của người bán là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "50"
+    },
+    {
+     "key": "B",
+     "text": "120"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "70"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Phải thu người bán (trả trước cho người bán) = số dư Nợ chi tiết của M = 50.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-32",
+   "num": 32,
+   "question": "Số dư chi tiết của TK 331_M là 50 bên Nợ, số dư của TK 331 là 70 bên Có. Vậy số dư chi tiết của TK 331_N là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "20 bên Có"
+    },
+    {
+     "key": "B",
+     "text": "20 bên Nợ"
+    },
+    {
+     "key": "C",
+     "text": "120 bên Nợ"
+    },
+    {
+     "key": "D",
+     "text": "120 bên Có"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dư Có tổng hợp 70 = dư Có N − dư Nợ M (50) ⇒ TK 331_N dư Có 120.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-33",
+   "num": 33,
+   "question": "Theo nguyên tắc ghi nhận doanh thu, điều kiện quan trọng nhất để ghi nhận doanh thu bán hàng là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hàng hóa đã được xuất kho."
+    },
+    {
+     "key": "B",
+     "text": "Người mua đã thanh toán tiền hàng."
+    },
+    {
+     "key": "C",
+     "text": "Doanh nghiệp đã chuyển giao phần lớn rủi ro và lợi ích gắn liền với quyền sở hữu hàng hóa cho người mua và có thể xác định được một cách đáng tin cậy giá trị doanh thu cũng như chi phí liên quan."
+    },
+    {
+     "key": "D",
+     "text": "Hợp đồng đã được ký kết."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Doanh thu ghi nhận khi đã chuyển giao phần lớn rủi ro, lợi ích gắn với quyền sở hữu và xác định được doanh thu, chi phí một cách đáng tin cậy.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-34",
+   "num": 34,
+   "question": "Thước đo nào là thước đo thích hợp trong Sổ Cái?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thước đo thời gian lao động"
+    },
+    {
+     "key": "B",
+     "text": "Tất cả các loại thước đo: hiện vật, giá trị và thời gian lao động"
+    },
+    {
+     "key": "C",
+     "text": "Thước đo giá trị"
+    },
+    {
+     "key": "D",
+     "text": "Thước đo hiện vật"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Sổ Cái (kế toán tổng hợp) chỉ dùng thước đo giá trị.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-35",
+   "num": 35,
+   "question": "Trong các đối tượng kế toán sau đây, đối tượng nào không phải là tài sản của đơn vị?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thương hiệu của đơn vị rất nổi tiếng ở địa phương"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí trả trước"
+    },
+    {
+     "key": "C",
+     "text": "Hàng hóa trong kho của đơn vị"
+    },
+    {
+     "key": "D",
+     "text": "Phần mềm máy tính do đơn vị mua về"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Thương hiệu tự tạo không xác định được giá trị tin cậy nên không ghi nhận là tài sản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-36",
+   "num": 36,
+   "question": "Trong các khoản mục chi phí dưới đây, tìm đáp án không cùng loại với các đáp án khác:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi tiền trả nợ người bán"
+    },
+    {
+     "key": "B",
+     "text": "Chi tiền thanh toán công tác phí cho nhân viên đi thu mua nguyên vật liệu"
+    },
+    {
+     "key": "C",
+     "text": "Chi tiền mua nguyên vật liệu nhập kho"
+    },
+    {
+     "key": "D",
+     "text": "Tính tiền lương cho nhân viên quản lý"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tính lương nhân viên quản lý là chi phí thời kỳ (CPQLDN); các khoản còn lại là chi tiền trả nợ hoặc chi phí hình thành giá gốc NVL.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-37",
+   "num": 37,
+   "question": "Trong các khoản mục kế toán sau đây, khoản mục nào không phải là chi phí để xác định lợi nhuận (chi phí thời kỳ)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi trả tiền vận chuyển hàng đi bán"
+    },
+    {
+     "key": "B",
+     "text": "Khấu hao thiết bị quản lý"
+    },
+    {
+     "key": "C",
+     "text": "Chi trả tiền lương cho nhân viên quản lý"
+    },
+    {
+     "key": "D",
+     "text": "Chi trả tiền vận chuyển hàng về kho"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chi phí vận chuyển hàng về kho tính vào giá gốc hàng tồn kho, không phải chi phí thời kỳ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-38",
+   "num": 38,
+   "question": "Trong các khoản mục kế toán sau đây, khoản mục nào là doanh thu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiền khách hàng ứng trước"
+    },
+    {
+     "key": "B",
+     "text": "Tiền cho thuê mặt bằng"
+    },
+    {
+     "key": "C",
+     "text": "Tiền khách hàng trả nợ"
+    },
+    {
+     "key": "D",
+     "text": "Tiền vay từ ngân hàng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tiền cho thuê mặt bằng là doanh thu; ứng trước, trả nợ, đi vay đều không phải doanh thu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-39",
+   "num": 39,
+   "question": "Trong lô 8.500 kg hàng E giá 64 nghìn đồng/kg, một nửa được nhập kho. Giá mua của phần nhập kho là bao nhiêu? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "544.000"
+    },
+    {
+     "key": "B",
+     "text": "288.000"
+    },
+    {
+     "key": "C",
+     "text": "136.000"
+    },
+    {
+     "key": "D",
+     "text": "272.000"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Giá mua phần nhập kho = 8.500 / 2 × 64 = 4.250 × 64 = 272.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-40",
+   "num": 40,
+   "question": "Trường hợp nào sau đây có thể làm Bảng cân đối tài khoản vẫn cân nhưng thông tin kế toán sai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chỉ ghi bên Nợ của nghiệp vụ."
+    },
+    {
+     "key": "B",
+     "text": "Cộng thiếu một khoản ở tổng phát sinh Có nhưng tổng phát sinh Nợ vẫn đủ."
+    },
+    {
+     "key": "C",
+     "text": "Ghi bên Có thấp hơn bên Nợ của cùng một nghiệp vụ."
+    },
+    {
+     "key": "D",
+     "text": "Ghi sai định khoản nhưng tổng số tiền ghi Nợ vẫn bằng tổng số tiền ghi Có."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ghi sai định khoản nhưng số tiền Nợ = Có thì bảng vẫn cân mà thông tin sai.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-41",
+   "num": 41,
+   "question": "Với 50 chiếc hàng A có doanh thu 215.000 và giá vốn 200.000 (đvt: 1.000 đồng), lãi gộp trước chi phí bán hàng và quản lý là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "20.000"
+    },
+    {
+     "key": "B",
+     "text": "15.000"
+    },
+    {
+     "key": "C",
+     "text": "25.000"
+    },
+    {
+     "key": "D",
+     "text": "10.000"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Lãi gộp = 215.000 − 200.000 = 15.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-42",
+   "num": 42,
+   "question": "100 chiếc hàng P được khách hàng chấp nhận mua với giá bán 2.000 nghìn đồng/chiếc. Doanh thu được ghi nhận là bao nhiêu? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "176.400"
+    },
+    {
+     "key": "B",
+     "text": "200.000"
+    },
+    {
+     "key": "C",
+     "text": "196.000"
+    },
+    {
+     "key": "D",
+     "text": "180.000"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Doanh thu = 100 × 2.000 = 200.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-43",
+   "num": 43,
+   "question": "50 chiếc hàng A có giá xuất kho 4.000 nghìn đồng/chiếc. Giá vốn hàng bán là bao nhiêu? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "180.000"
+    },
+    {
+     "key": "B",
+     "text": "215.000"
+    },
+    {
+     "key": "C",
+     "text": "250.000"
+    },
+    {
+     "key": "D",
+     "text": "200.000"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Giá vốn = 50 × 4.000 = 200.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-44",
+   "num": 44,
+   "question": "Bán hàng cho khách hàng đã thu bằng tiền mặt 100 triệu, tiền gửi ngân hàng 200 triệu, chưa thu tiền khách hàng 300 triệu. Khách hàng trả nợ 50 triệu; khách hàng ứng trước 50 triệu. Vậy doanh thu bán hàng trong kỳ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "650"
+    },
+    {
+     "key": "B",
+     "text": "700"
+    },
+    {
+     "key": "C",
+     "text": "600"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Doanh thu = 100 + 200 + 300 = 600 triệu; khách trả nợ và ứng trước không phải doanh thu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-45",
+   "num": 45,
+   "question": "Báo cáo nào sau đây báo cáo về kết quả hoạt động kinh doanh trong một kỳ kế toán?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Báo cáo kết quả hoạt động kinh doanh"
+    },
+    {
+     "key": "B",
+     "text": "Bảng cân đối kế toán"
+    },
+    {
+     "key": "C",
+     "text": "Thuyết minh báo cáo tài chính"
+    },
+    {
+     "key": "D",
+     "text": "Báo cáo lưu chuyển tiền tệ"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Báo cáo kết quả hoạt động kinh doanh phản ánh kết quả kinh doanh trong một kỳ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-46",
+   "num": 46,
+   "question": "Báo cáo nào sau đây không được lập trên cơ sở kế toán dồn tích?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thuyết minh báo cáo tài chính"
+    },
+    {
+     "key": "B",
+     "text": "Báo cáo lưu chuyển tiền tệ"
+    },
+    {
+     "key": "C",
+     "text": "Báo cáo kết quả hoạt động kinh doanh"
+    },
+    {
+     "key": "D",
+     "text": "Bảng cân đối kế toán"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Báo cáo lưu chuyển tiền tệ lập theo cơ sở tiền.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-47",
+   "num": 47,
+   "question": "Báo cáo nào sau đây không phải là báo cáo bắt buộc?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Báo cáo phân tích sản lượng tiêu thụ"
+    },
+    {
+     "key": "B",
+     "text": "Báo cáo kết quả hoạt động kinh doanh"
+    },
+    {
+     "key": "C",
+     "text": "Báo cáo lưu chuyển tiền tệ"
+    },
+    {
+     "key": "D",
+     "text": "Bảng cân đối kế toán"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Báo cáo phân tích sản lượng tiêu thụ là báo cáo quản trị, không bắt buộc.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-48",
+   "num": 48,
+   "question": "Câu nào trong số các câu dưới đây không phải là mục đích của Sổ Nhật ký?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ghi chép lại toàn bộ các nghiệp vụ kinh tế phát sinh trong kỳ của đơn vị"
+    },
+    {
+     "key": "B",
+     "text": "Là một trong các cơ sở để kiểm tra các sai sót trong quá trình ghi chép các nghiệp vụ"
+    },
+    {
+     "key": "C",
+     "text": "Tổng hợp số phát sinh của từng tài khoản"
+    },
+    {
+     "key": "D",
+     "text": "Chỉ ra thứ tự thời gian của các nghiệp vụ kinh tế phát sinh"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tổng hợp số phát sinh của từng tài khoản là chức năng của Sổ Cái, không phải Sổ Nhật ký.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-49",
+   "num": 49,
+   "question": "Chi phí quản lý doanh nghiệp bao gồm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi phí vận chuyển hàng đi bán"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí tiếp khách của giám đốc"
+    },
+    {
+     "key": "C",
+     "text": "Chi phí điện, nước tại cửa hàng"
+    },
+    {
+     "key": "D",
+     "text": "Chi phí quảng cáo"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Chi phí tiếp khách của giám đốc là chi phí quản lý doanh nghiệp; các khoản còn lại là chi phí bán hàng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-50",
+   "num": 50,
+   "question": "Chi phí thời kỳ dùng để xác định lợi nhuận bao gồm nội dung nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chỉ chi phí hình thành nhà xưởng"
+    },
+    {
+     "key": "B",
+     "text": "Chỉ chi phí trả trước cho nhiều kỳ"
+    },
+    {
+     "key": "C",
+     "text": "Chỉ giá mua hàng tồn kho cuối kỳ"
+    },
+    {
+     "key": "D",
+     "text": "Giá vốn hàng bán, chi phí bán hàng và chi phí quản lý doanh nghiệp"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chi phí xác định lợi nhuận gồm giá vốn hàng bán, chi phí bán hàng và chi phí quản lý doanh nghiệp.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-51",
+   "num": 51,
+   "question": "Cơ sở dồn tích khác biệt cơ bản với cơ sở tiền mặt ở điểm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chỉ ghi nhận khi có dòng tiền thực tế phát sinh."
+    },
+    {
+     "key": "B",
+     "text": "Không cho phép ghi nhận các khoản phải thu, phải trả."
+    },
+    {
+     "key": "C",
+     "text": "Chỉ áp dụng đối với doanh nghiệp vừa và nhỏ."
+    },
+    {
+     "key": "D",
+     "text": "Doanh thu và chi phí được ghi nhận khi phát sinh nghĩa vụ kinh tế (không phụ thuộc vào thời điểm thu/chi tiền), từ đó phản ánh đúng hơn hiệu quả hoạt động của kỳ."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Cơ sở dồn tích ghi nhận doanh thu, chi phí khi phát sinh, không phụ thuộc thời điểm thu, chi tiền.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-52",
+   "num": 52,
+   "question": "Công ty mua 150.000 sản phẩm và đã bán 120.000 sản phẩm, giả sử không có hao hụt. Số lượng hàng tồn kho cuối kỳ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "270.000 sản phẩm"
+    },
+    {
+     "key": "B",
+     "text": "30.000 sản phẩm"
+    },
+    {
+     "key": "C",
+     "text": "120.000 sản phẩm"
+    },
+    {
+     "key": "D",
+     "text": "20.000 sản phẩm"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tồn cuối = 150.000 − 120.000 = 30.000 sản phẩm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-53",
+   "num": 53,
+   "question": "Doanh nghiệp mua 200 chiếc hàng P với giá 1.800 nghìn đồng/chiếc và được hưởng chiết khấu thương mại 2% trên giá mua. Giá gốc của toàn bộ lô hàng, chưa xét chi phí khác, là bao nhiêu? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "356.400"
+    },
+    {
+     "key": "B",
+     "text": "352.800"
+    },
+    {
+     "key": "C",
+     "text": "360.000"
+    },
+    {
+     "key": "D",
+     "text": "367.200"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Giá gốc = 200 × 1.800 × 98% = 352.800.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-54",
+   "num": 54,
+   "question": "Doanh nghiệp mua 8.500 kg hàng E với giá 64 nghìn đồng/kg. Tổng giá mua của lô hàng là bao nhiêu? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "576.000"
+    },
+    {
+     "key": "B",
+     "text": "272.000"
+    },
+    {
+     "key": "C",
+     "text": "480.000"
+    },
+    {
+     "key": "D",
+     "text": "544.000"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tổng giá mua = 8.500 × 64 = 544.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-55",
+   "num": 55,
+   "question": "Doanh nghiệp xuất bán 50 chiếc hàng A với giá bán 4.300 nghìn đồng/chiếc. Doanh thu bán hàng là bao nhiêu? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "220.000"
+    },
+    {
+     "key": "B",
+     "text": "200.000"
+    },
+    {
+     "key": "C",
+     "text": "215.000"
+    },
+    {
+     "key": "D",
+     "text": "210.000"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Doanh thu = 50 × 4.300 = 215.000.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-56",
+   "num": 56,
+   "question": "Đầu kỳ, tổng tài sản của doanh nghiệp là 600 triệu, nợ phải trả là 200 triệu. Trong kỳ doanh thu phát sinh lớn hơn chi phí phát sinh là 50 triệu thì vốn chủ sở hữu của doanh nghiệp ở cuối kỳ là (cho biết trong kỳ không có rút vốn hay bổ sung vốn và thuế suất thuế thu nhập doanh nghiệp là 0%):",
+   "options": [
+    {
+     "key": "A",
+     "text": "650 triệu"
+    },
+    {
+     "key": "B",
+     "text": "800 triệu"
+    },
+    {
+     "key": "C",
+     "text": "400 triệu"
+    },
+    {
+     "key": "D",
+     "text": "450 triệu"
+    }
+   ],
+   "answer": "D",
+   "explanation": "VCSH cuối = (600 − 200) + 50 = 450 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-57",
+   "num": 57,
+   "question": "Điểm khác biệt cơ bản nhất giữa kế toán tài chính và kế toán quản trị về đối tượng sử dụng thông tin là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kế toán tài chính hướng tới các đối tượng bên ngoài doanh nghiệp với thông tin mang tính lịch sử và được chuẩn hóa, trong khi kế toán quản trị hướng tới ban quản trị nội bộ với thông tin mang tính tương lai và linh hoạt."
+    },
+    {
+     "key": "B",
+     "text": "Kế toán tài chính bắt buộc phải tuân thủ chuẩn mực, kế toán quản trị không có bất kỳ nguyên tắc nào."
+    },
+    {
+     "key": "C",
+     "text": "Kế toán tài chính sử dụng đơn vị tiền tệ, kế toán quản trị không sử dụng đơn vị tiền tệ."
+    },
+    {
+     "key": "D",
+     "text": "Kế toán tài chính chỉ phục vụ nhà nước, kế toán quản trị phục vụ chủ doanh nghiệp."
+    }
+   ],
+   "answer": "A",
+   "explanation": "KTTC hướng ra bên ngoài, thông tin lịch sử, chuẩn hóa; KTQT phục vụ nội bộ, hướng tương lai, linh hoạt.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-58",
+   "num": 58,
+   "question": "Giao dịch nào sau đây không ảnh hưởng đến tổng giá trị tài sản hay nguồn vốn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khách hàng trả nợ 100 triệu đồng bằng tiền gửi ngân hàng"
+    },
+    {
+     "key": "B",
+     "text": "Trả nợ 100 triệu đồng cho nhà cung cấp bằng tiền mặt"
+    },
+    {
+     "key": "C",
+     "text": "Chủ sở hữu rút vốn bằng chuyển khoản là 100 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Mua hàng hoá chưa trả tiền cho người bán là 100 triệu đồng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Khách trả nợ bằng TGNH: tiền tăng, phải thu giảm – tổng không đổi.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-59",
+   "num": 59,
+   "question": "Giao dịch nào sau đây làm tăng tài sản của doanh nghiệp?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khách hàng ứng trước 5 triệu đồng bằng tiền mặt để mua hàng"
+    },
+    {
+     "key": "B",
+     "text": "Công ty ứng trước 5 triệu đồng cho người bán bằng chuyển khoản để mua hàng"
+    },
+    {
+     "key": "C",
+     "text": "Công ty mua một lô hàng thanh toán ngay bằng tiền mặt"
+    },
+    {
+     "key": "D",
+     "text": "Khách hàng trả nợ 10 triệu đồng bằng tiền gửi ngân hàng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Khách ứng trước bằng tiền mặt: tiền (TS) tăng, nợ phải trả tăng. B, C, D chỉ là TS tăng – TS giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-3-60",
+   "num": 60,
+   "question": "Giấy báo Nợ của ngân hàng phản ánh:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiền tăng lên"
+    },
+    {
+     "key": "B",
+     "text": "Nhập kho hàng hóa"
+    },
+    {
+     "key": "C",
+     "text": "Tiền bị trừ khỏi tài khoản"
+    },
+    {
+     "key": "D",
+     "text": "Doanh thu bán hàng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Giấy báo Nợ của ngân hàng báo tiền trong tài khoản bị trừ (giảm).",
+   "needsReview": false,
+   "incomplete": false
+  }
+ ]
+}

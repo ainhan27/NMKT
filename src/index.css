@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Màu được khai báo bằng biến CSS để Light/Dark chỉ cần đổi biến, không cần lặp class dark: */
+@theme inline {
+  --color-page: var(--c-page);
+  --color-card: var(--c-card);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-accent: var(--c-accent);
+  --color-on-accent: var(--c-on-accent);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-ok: var(--c-ok);
+  --color-ok-soft: var(--c-ok-soft);
+  --color-bad: var(--c-bad);
+  --color-bad-soft: var(--c-bad-soft);
+  --color-warn: var(--c-warn);
+  --color-warn-soft: var(--c-warn-soft);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+:root {
+  --c-page: #f4f6f9;
+  --c-card: #ffffff;
+  --c-ink: #0f172a;
+  --c-muted: #5b6678;
+  --c-line: #e2e8f0;
+  --c-accent: #1e40af;
+  --c-on-accent: #ffffff;
+  --c-accent-soft: #e5ecfb;
+  --c-ok: #15803d;
+  --c-ok-soft: #dcfce7;
+  --c-bad: #b91c1c;
+  --c-bad-soft: #fee2e2;
+  --c-warn: #a15c07;
+  --c-warn-soft: #fef3c7;
+  color-scheme: light;
+}
+
+.dark {
+  --c-page: #0b1120;
+  --c-card: #131c2e;
+  --c-ink: #e2e8f0;
+  --c-muted: #94a3b8;
+  --c-line: #26344d;
+  --c-accent: #7aa2f7;
+  --c-on-accent: #0b1120;
+  --c-accent-soft: #1b2a47;
+  --c-ok: #4ade80;
+  --c-ok-soft: #10301d;
+  --c-bad: #f87171;
+  --c-bad-soft: #3b1618;
+  --c-warn: #fbbf24;
+  --c-warn-soft: #3a2a0b;
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--c-page);
+  color: var(--c-ink);
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+}
+
+/* Chuyển màu mượt khi đổi Light/Dark */
+.theme-fade,
+.theme-fade * {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-sheet { animation: sheet-up 0.22s ease-out; }
+.animate-fade { animation: fade-in 0.18s ease-out; }

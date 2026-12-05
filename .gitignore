@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+Thumbs.db
+
+# File đề gốc: dữ liệu đã được trích sang src/data/, không cần đưa lên repo công khai
+*.docx

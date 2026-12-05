@@ -1,0 +1,1629 @@
+{
+ "id": "thi-thu-4",
+ "title": "Thi thử 4",
+ "subtitle": "Đề thi thử 2026-2027",
+ "sourceTitle": "Đề số 4: thi thử 2026-2027",
+ "missingNotes": [],
+ "questions": [
+  {
+   "id": "thi-thu-4-1",
+   "num": 1,
+   "question": "Báo cáo nào sau đây cho biết lợi nhuận của DN trong kỳ kế toán?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Báo cáo lưu chuyển tiền tệ"
+    },
+    {
+     "key": "B",
+     "text": "Thuyết minh báo cáo tài chính"
+    },
+    {
+     "key": "C",
+     "text": "Báo cáo kết quả hoạt động kinh doanh"
+    },
+    {
+     "key": "D",
+     "text": "Bảng cân đối kế toán"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Báo cáo kết quả hoạt động kinh doanh cho biết lợi nhuận trong kỳ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-2",
+   "num": 2,
+   "question": "Khoản mục nào sau đây cần thực hiện bút toán điều chỉnh cuối kỳ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhận trước tiền cung cấp dịch vụ cho nhiều kỳ kinh doanh"
+    },
+    {
+     "key": "B",
+     "text": "Nhận vốn góp liên doanh từ đơn vị khác"
+    },
+    {
+     "key": "C",
+     "text": "Chủ sở hữu góp vốn kinh doanh bằng tiền gửi ngân hàng"
+    },
+    {
+     "key": "D",
+     "text": "Thu tiền bán hàng hoá trong kỳ"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Nhận trước tiền dịch vụ cho nhiều kỳ phải điều chỉnh cuối kỳ để ghi nhận phần doanh thu đã thực hiện.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-3",
+   "num": 3,
+   "question": "Lợi nhuận là số dương sẽ làm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm TS và tăng nợ phải trả"
+    },
+    {
+     "key": "B",
+     "text": "Giảm TS và giảm VCSH"
+    },
+    {
+     "key": "C",
+     "text": "Tăng nợ phải trả và tăng VCSH"
+    },
+    {
+     "key": "D",
+     "text": "Tăng TS và tăng VCSH"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Lợi nhuận dương làm tài sản tăng và vốn chủ sở hữu tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-4",
+   "num": 4,
+   "question": "Mối quan hệ giữa sổ kế toán tổng hợp và sổ kế toán chi tiết là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hoàn toàn độc lập"
+    },
+    {
+     "key": "B",
+     "text": "Không cần đối chiếu"
+    },
+    {
+     "key": "C",
+     "text": "Chỉ đối chiếu cuối năm"
+    },
+    {
+     "key": "D",
+     "text": "Phải khớp đúng số liệu"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Số liệu sổ tổng hợp và sổ chi tiết phải khớp đúng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-5",
+   "num": 5,
+   "question": "Một chứng từ điện tử dùng để chi tiền đã có chữ ký điện tử của kế toán trưởng nhưng chưa có sự phê duyệt của người có thẩm quyền duyệt chi. Doanh nghiệp vẫn thực hiện thanh toán. Đánh giá nào chính xác nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chưa đáp ứng yêu cầu về chứng từ chi tiền."
+    },
+    {
+     "key": "B",
+     "text": "Hợp lệ nếu khoản tiền dưới một mức nhất định."
+    },
+    {
+     "key": "C",
+     "text": "Hợp lệ vì kế toán trưởng chịu trách nhiệm về khoản chi."
+    },
+    {
+     "key": "D",
+     "text": "Hợp lệ nếu chứng từ có chữ ký điện tử."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Chi tiền phải có phê duyệt của người có thẩm quyền; thiếu phê duyệt là chưa đáp ứng yêu cầu chứng từ chi tiền.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-6",
+   "num": 6,
+   "question": "Một doanh nghiệp có tài sản là 800 triệu đồng và các khoản nợ là 200 triệu đồng. Giả sử tổng tài sản tăng thêm 200 triệu đồng và các khoản nợ phải trả tăng thêm 300 triệu đồng trong cùng một kỳ kế toán, thì vốn chủ sở hữu doanh nghiệp sẽ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.000 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "600 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "500 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "400 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "VCSH = (800 + 200) − (200 + 300) = 500 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-7",
+   "num": 7,
+   "question": "Một doanh nghiệp lập chứng từ điện tử cho một nghiệp vụ mua hàng. Chứng từ có đầy đủ nội dung theo Luật Kế toán nhưng dữ liệu không được mã hóa và có thể bị thay đổi trong quá trình truyền qua mạng. Nhận định nào đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vẫn là chứng từ kế toán nếu doanh nghiệp in ra giấy."
+    },
+    {
+     "key": "B",
+     "text": "Chỉ cần người bán xác nhận là đủ."
+    },
+    {
+     "key": "C",
+     "text": "Vẫn là chứng từ kế toán vì đã có chữ ký điện tử."
+    },
+    {
+     "key": "D",
+     "text": "Chưa đáp ứng điều kiện để được coi là chứng từ kế toán điện tử theo Luật Kế toán."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chứng từ điện tử phải bảo đảm tính toàn vẹn, an toàn dữ liệu; có thể bị thay đổi khi truyền thì chưa đạt yêu cầu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-8",
+   "num": 8,
+   "question": "Một kế toán từ chối điều chỉnh tăng doanh thu không có căn cứ dù chịu áp lực từ giám đốc đang thể hiện rõ nhất phẩm chất nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chính trực"
+    },
+    {
+     "key": "B",
+     "text": "Bảo mật"
+    },
+    {
+     "key": "C",
+     "text": "Thận trọng nghề nghiệp"
+    },
+    {
+     "key": "D",
+     "text": "Năng lực chuyên môn"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Không chiều theo áp lực để ghi sai doanh thu là thể hiện tính chính trực.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-9",
+   "num": 9,
+   "question": "Một rủi ro của chứng từ điện tử là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không thể ký điện tử."
+    },
+    {
+     "key": "B",
+     "text": "Không thể lưu trữ."
+    },
+    {
+     "key": "C",
+     "text": "Không có giá trị pháp lý."
+    },
+    {
+     "key": "D",
+     "text": "Mất an toàn dữ liệu nếu không được bảo mật tốt."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Rủi ro của chứng từ điện tử là mất an toàn dữ liệu nếu không được bảo mật tốt.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-10",
+   "num": 10,
+   "question": "Mua công cụ dụng cụ nhập kho giá 15.000, thanh toán bằng chuyển khoản; chi phí vận chuyển 420 trả bằng tiền mặt. Cách định khoản nào phù hợp? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 153: 15.000 / Có TK 112: 15.000; Nợ TK 641: 420 / Có TK 111: 420"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 153: 15.420 / Có TK 331: 15.420"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 153: 15.420 / Có TK 112: 15.000, Có TK 111: 420"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 632: 15.420 / Có TK 112: 15.000, Có TK 111: 420"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chi phí vận chuyển tính vào giá gốc CCDC: Nợ 153: 15.420 / Có 112: 15.000, Có 111: 420.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-11",
+   "num": 11,
+   "question": "Nếu tài sản tăng 200 triệu đồng trong kỳ và tổng nợ phải trả tăng 120 triệu đồng trong cùng kỳ, thì giá trị và xu hướng biến động của vốn chủ sở hữu trong kỳ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm 80 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Giảm 320 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Tăng 80 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Tăng 320 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "ΔVCSH = ΔTS − ΔNPT = 200 − 120 = +80 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-12",
+   "num": 12,
+   "question": "Ngày 1/11/N, doanh nghiệp chuyển khoản trả trước tiền thuê nhà 240 triệu đồng trong 12 tháng để làm văn phòng. Kỳ kế toán của doanh nghiệp là tháng, bút toán ghi nhận tiền thuê nhà tại thời điểm cuối tháng 11/N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 642 / Có TK 112: 20"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 642 / Có TK 242: 20"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 642 / Có TK 242: 240"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 642 / Có TK 112: 240"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Cuối tháng 11 phân bổ 1 tháng: 240 / 12 = 20: Nợ 642 / Có 242.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-13",
+   "num": 13,
+   "question": "Ngày 1/11/N, doanh nghiệp chuyển khoản trả trước tiền thuê nhà 240 triệu đồng trong 12 tháng để làm văn phòng. Kỳ kế toán của doanh nghiệp là tháng, bút toán ghi nhận tiền thuê nhà tại thời điểm 1/11/N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 642 / Có TK 242: 20"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 642 / Có TK 112: 20"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 112 / Có TK 242: 240"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 242 / Có TK 112: 240"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ngày 1/11 trả trước tiền thuê 12 tháng: Nợ 242 / Có 112: 240.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-14",
+   "num": 14,
+   "question": "Ngày 1/11/N, doanh nghiệp nhận trước tiền thuê nhà 240 triệu đồng từ khách hàng trong 12 tháng bằng chuyển khoản. Kỳ kế toán của doanh nghiệp là tháng, bút toán ghi nhận doanh thu cho thuê nhà tại thời điểm cuối tháng 11/N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 112 / Có TK 511: 240"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 3387 / Có TK 112: 20"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 3387 / Có TK 511: 20"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 112 / Có TK 3387: 240"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Cuối tháng 11 ghi nhận 1 tháng doanh thu: Nợ 3387 / Có 511: 20.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-15",
+   "num": 15,
+   "question": "Ngày 1/11/N, doanh nghiệp nhận trước tiền thuê nhà 240 triệu đồng từ khách hàng trong 12 tháng bằng chuyển khoản. Kỳ kế toán của doanh nghiệp là tháng, bút toán ghi nhận tiền cho thuê nhà tại thời điểm 1/11/N là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 3387 / Có TK 112: 20"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 112 / Có TK 3387: 240"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 112 / Có TK 511: 240"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 3387 / Có TK 511: 20"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ngày 1/11 nhận trước tiền cho thuê: Nợ 112 / Có 3387: 240.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-16",
+   "num": 16,
+   "question": "Nghiệp vụ kinh tế “Khấu hao TSCĐ dùng ở bộ phận văn phòng là 100 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "C",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, TS giảm"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Khấu hao: hao mòn tăng làm giá trị TSCĐ (TS) giảm; chi phí làm VCSH (NV) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-17",
+   "num": 17,
+   "question": "Nghiệp vụ kinh tế “Tiền điện, nước,… dùng ở bộ phận văn phòng là 100 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "B",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "C",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, TS giảm"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Nếu chi phí điện nước đã thanh toán: TS giảm, VCSH (NV) giảm. Nếu chưa thanh toán thì là NV tăng (nợ phải trả) – NV giảm (VCSH). Đề không nói rõ.",
+   "needsReview": true,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-18",
+   "num": 18,
+   "question": "Nghiệp vụ kinh tế “Tiền lương phải trả cho nhân viên bán hàng là 200 triệu đồng” sẽ làm cho:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TS tăng, NV tăng"
+    },
+    {
+     "key": "B",
+     "text": "NV tăng, NV giảm"
+    },
+    {
+     "key": "C",
+     "text": "TS giảm, NV giảm"
+    },
+    {
+     "key": "D",
+     "text": "TS tăng, TS giảm"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Lương phải trả bán hàng: nợ phải trả (NV) tăng, chi phí làm VCSH (NV) giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-19",
+   "num": 19,
+   "question": "Nhân viên dùng tiền tạm ứng 10.000 để mua vật liệu, cuối kỳ vật liệu vẫn chưa về nhập kho. Định khoản nào phù hợp? (đvt: 1.000 đồng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 152 / Có TK 141"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 151 / Có TK 141"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 141 / Có TK 151"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 632 / Có TK 141"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Vật liệu mua bằng tiền tạm ứng nhưng chưa về kho là hàng mua đang đi đường: Nợ 151 / Có 141.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-20",
+   "num": 20,
+   "question": "Nội dung của nghiệp vụ kinh tế: “Nợ TK 112 / Có TK 131”",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả 2 đáp án đều đúng"
+    },
+    {
+     "key": "B",
+     "text": "Khách hàng ứng trước tiền cho DN để mua hàng hoá bằng chuyển khoản"
+    },
+    {
+     "key": "C",
+     "text": "Khách hàng trả nợ cho DN bằng chuyển khoản"
+    },
+    {
+     "key": "D",
+     "text": "Cả 2 đáp án đều sai"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Nợ 112 / Có 131 có thể là khách trả nợ hoặc khách ứng trước bằng chuyển khoản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-21",
+   "num": 21,
+   "question": "Phát biểu nào sau đây không đúng về tài khoản lưỡng tính:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TK vừa có kết cấu của TK phản ánh TS và kết cấu của TK phản ánh NV"
+    },
+    {
+     "key": "B",
+     "text": "TK tổng hợp đồng thời có số dư bên Nợ và số dư bên Có trong một kỳ kế toán"
+    },
+    {
+     "key": "C",
+     "text": "TK Phải thu của khách hàng và TK Phải trả cho người bán là TK lưỡng tính"
+    },
+    {
+     "key": "D",
+     "text": "TK có thể có số dư bên Nợ hoặc số dư bên Có"
+    }
+   ],
+   "answer": "B",
+   "explanation": "TK lưỡng tính chỉ phản ánh số dư tổng hợp ở một bên; số dư hai bên chỉ xuất hiện ở các tài khoản chi tiết.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-22",
+   "num": 22,
+   "question": "Phát sinh chi phí sẽ làm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm TS và tăng nợ phải trả"
+    },
+    {
+     "key": "B",
+     "text": "Tăng TS và tăng VCSH"
+    },
+    {
+     "key": "C",
+     "text": "Tăng nợ phải trả và tăng VCSH"
+    },
+    {
+     "key": "D",
+     "text": "Giảm TS và giảm VCSH"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Phát sinh chi phí (vd: trả tiền) làm tài sản giảm và VCSH giảm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-23",
+   "num": 23,
+   "question": "Phát sinh doanh thu sẽ làm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng TS này và giảm TS khác"
+    },
+    {
+     "key": "B",
+     "text": "Giảm TS và tăng nợ phải trả"
+    },
+    {
+     "key": "C",
+     "text": "Tăng nợ phải trả và tăng VCSH"
+    },
+    {
+     "key": "D",
+     "text": "Tăng TS và tăng VCSH"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Phát sinh doanh thu (thu tiền/bán chịu) làm tài sản tăng và VCSH tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-24",
+   "num": 24,
+   "question": "Quan hệ đối ứng kế toán nào sau đây không tồn tại?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ phải trả tăng và Nợ phải trả giảm"
+    },
+    {
+     "key": "B",
+     "text": "TS tăng và Doanh thu tăng"
+    },
+    {
+     "key": "C",
+     "text": "Nợ phải trả giảm và VCSH tăng"
+    },
+    {
+     "key": "D",
+     "text": "Nợ phải trả giảm và Chi phí tăng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Nợ phải trả giảm và chi phí tăng đều ghi bên Nợ nên không thể đối ứng với nhau.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-25",
+   "num": 25,
+   "question": "Sơ đồ trình tự ghi sổ của hình thức Nhật ký chung là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhật ký chung → Chứng từ → Báo cáo"
+    },
+    {
+     "key": "B",
+     "text": "Báo cáo tài chính → Chứng từ → Sổ Cái"
+    },
+    {
+     "key": "C",
+     "text": "Chứng từ → Nhật ký chung → Sổ Cái → Báo cáo tài chính"
+    },
+    {
+     "key": "D",
+     "text": "Sổ Cái → Chứng từ → Nhật ký chung"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Trình tự ghi sổ: Chứng từ → Nhật ký chung → Sổ Cái → Báo cáo tài chính.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-26",
+   "num": 26,
+   "question": "Số liệu trên Bảng cân đối kế toán mang tính chất:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời điểm"
+    },
+    {
+     "key": "B",
+     "text": "Thời kỳ"
+    },
+    {
+     "key": "C",
+     "text": "Cả 2 đều sai"
+    },
+    {
+     "key": "D",
+     "text": "Cả 2 đều đúng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Số liệu BCĐKT mang tính thời điểm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-27",
+   "num": 27,
+   "question": "Số liệu trên Báo cáo kết quả hoạt động kinh doanh mang tính chất:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời kỳ"
+    },
+    {
+     "key": "B",
+     "text": "Thời điểm"
+    },
+    {
+     "key": "C",
+     "text": "Cả 2 đều sai"
+    },
+    {
+     "key": "D",
+     "text": "Cả 2 đều đúng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Số liệu BC KQHĐKD mang tính thời kỳ.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-28",
+   "num": 28,
+   "question": "Sổ Nhật ký chung có vai trò:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sổ kế toán tổng hợp"
+    },
+    {
+     "key": "B",
+     "text": "Báo cáo tài chính"
+    },
+    {
+     "key": "C",
+     "text": "Chứng từ kế toán"
+    },
+    {
+     "key": "D",
+     "text": "Sổ kế toán chi tiết"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Sổ Nhật ký chung là sổ kế toán tổng hợp.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-29",
+   "num": 29,
+   "question": "Tài khoản 214 là tài khoản:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TK điều chỉnh tăng TS"
+    },
+    {
+     "key": "B",
+     "text": "TK điều chỉnh giảm TS"
+    },
+    {
+     "key": "C",
+     "text": "TK điều chỉnh tăng NV"
+    },
+    {
+     "key": "D",
+     "text": "TK phản ánh NV"
+    }
+   ],
+   "answer": "B",
+   "explanation": "TK 214 là tài khoản điều chỉnh giảm tài sản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-30",
+   "num": 30,
+   "question": "Theo cơ sở dồn tích, doanh thu bán hàng trả chậm được ghi nhận khi nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chỉ khi khách hàng thanh toán toàn bộ"
+    },
+    {
+     "key": "B",
+     "text": "Khi doanh nghiệp dự kiến sẽ bán được hàng"
+    },
+    {
+     "key": "C",
+     "text": "Khi doanh nghiệp ký hợp đồng, dù chưa giao hàng"
+    },
+    {
+     "key": "D",
+     "text": "Khi quyền sở hữu hàng hóa đã được chuyển giao cho khách hàng, dù chưa thu tiền"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Theo dồn tích, doanh thu ghi khi chuyển giao quyền sở hữu hàng hóa dù chưa thu tiền.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-31",
+   "num": 31,
+   "question": "Theo kê khai thường xuyên, hàng tồn kho đầu kỳ 120 triệu đồng, hàng mua trong kỳ 700 triệu đồng và giá vốn hàng bán 650 triệu đồng. Hàng tồn kho cuối kỳ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "170 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "190 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "150 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "270 triệu đồng"
+    }
+   ],
+   "answer": "A",
+   "explanation": "KKTX: Tồn cuối = 120 + 700 − 650 = 170 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-32",
+   "num": 32,
+   "question": "Theo kiểm kê định kỳ, hàng tồn kho đầu kỳ 80 triệu đồng, hàng mua trong kỳ 520 triệu đồng và hàng tồn kho cuối kỳ 110 triệu đồng. Giá vốn hàng bán là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "470 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "710 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "490 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "410 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "KKĐK: Giá vốn = 80 + 520 − 110 = 490 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-33",
+   "num": 33,
+   "question": "Theo VAS 01, một khoản mục được ghi nhận là tài sản khi đáp ứng điều kiện nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Doanh nghiệp kiểm soát được tài sản, có khả năng thu được lợi ích kinh tế trong tương lai và giá trị được xác định một cách đáng tin cậy."
+    },
+    {
+     "key": "B",
+     "text": "Doanh nghiệp chắc chắn đã thanh toán bằng tiền cho khoản mục đó."
+    },
+    {
+     "key": "C",
+     "text": "Khoản mục đó được hình thành từ vốn chủ sở hữu của doanh nghiệp."
+    },
+    {
+     "key": "D",
+     "text": "Khoản mục đó có thời gian sử dụng trên 12 tháng và giá trị lớn."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tài sản được ghi nhận khi doanh nghiệp kiểm soát, có khả năng thu lợi ích kinh tế tương lai và xác định giá trị đáng tin cậy.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-34",
+   "num": 34,
+   "question": "Thông tin kế toán giúp nhà đầu tư hiện hữu và tiềm năng chủ yếu đánh giá nội dung nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mức độ nổi tiếng của nhãn hiệu mà không cần dữ liệu tài chính"
+    },
+    {
+     "key": "B",
+     "text": "Khả năng sinh lợi, rủi ro và triển vọng của doanh nghiệp"
+    },
+    {
+     "key": "C",
+     "text": "Sở thích cá nhân của từng nhân viên"
+    },
+    {
+     "key": "D",
+     "text": "Số lượng cuộc họp nội bộ trong năm"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Nhà đầu tư dùng thông tin kế toán để đánh giá khả năng sinh lợi, rủi ro và triển vọng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-35",
+   "num": 35,
+   "question": "Tìm đáp án không cùng loại với các đáp án khác:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tài sản cố định hữu hình"
+    },
+    {
+     "key": "B",
+     "text": "Doanh nghiệp ứng trước cho người bán để mua hàng"
+    },
+    {
+     "key": "C",
+     "text": "Tiền mặt"
+    },
+    {
+     "key": "D",
+     "text": "Khách hàng ứng trước cho doanh nghiệp để mua hàng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Khách hàng ứng trước là nợ phải trả; ba khoản còn lại là tài sản.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-36",
+   "num": 36,
+   "question": "Trình tự nào phản ánh hợp lý quy trình kế toán cơ bản?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhận diện nghiệp vụ → thu thập chứng từ → ghi chép, phân loại → tổng hợp → lập và cung cấp báo cáo"
+    },
+    {
+     "key": "B",
+     "text": "Lập báo cáo → thu thập chứng từ → nhận diện nghiệp vụ → ghi sổ"
+    },
+    {
+     "key": "C",
+     "text": "Dự báo lợi nhuận → lập báo cáo → bỏ qua chứng từ → ghi sổ"
+    },
+    {
+     "key": "D",
+     "text": "Thu tiền → lập báo cáo → ký hợp đồng → phân loại nghiệp vụ"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Quy trình: nhận diện nghiệp vụ → thu thập chứng từ → ghi chép, phân loại → tổng hợp → lập và cung cấp báo cáo.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-37",
+   "num": 37,
+   "question": "Trong doanh nghiệp, sổ kế toán chi tiết có thể được mở:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chỉ theo quy định của thuế"
+    },
+    {
+     "key": "B",
+     "text": "Không được mở thêm"
+    },
+    {
+     "key": "C",
+     "text": "Chỉ theo báo cáo tài chính"
+    },
+    {
+     "key": "D",
+     "text": "Theo yêu cầu quản lý"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Sổ chi tiết được mở theo yêu cầu quản lý của doanh nghiệp.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-38",
+   "num": 38,
+   "question": "Trong hình thức Nhật ký chung, việc ghi Sổ Cái được thực hiện:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không cần ghi"
+    },
+    {
+     "key": "B",
+     "text": "Trước khi ghi Nhật ký chung"
+    },
+    {
+     "key": "C",
+     "text": "Trước khi lập chứng từ"
+    },
+    {
+     "key": "D",
+     "text": "Sau khi ghi Nhật ký chung"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ghi Sổ Cái sau khi ghi Nhật ký chung.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-39",
+   "num": 39,
+   "question": "Trong kỳ kế toán, ghi Nợ mà quên ghi Có hoặc ngược lại sẽ dẫn đến mất cân đối đối với:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Số dư đầu kỳ và Số dư cuối kỳ"
+    },
+    {
+     "key": "B",
+     "text": "Số dư cuối kỳ và SPS trong kỳ"
+    },
+    {
+     "key": "C",
+     "text": "Số dư đầu kỳ và SPS trong kỳ"
+    },
+    {
+     "key": "D",
+     "text": "Số dư đầu kỳ, SPS trong kỳ và Số dư cuối kỳ"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ghi một bên làm lệch tổng phát sinh và số dư cuối kỳ; số dư đầu kỳ không bị ảnh hưởng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-40",
+   "num": 40,
+   "question": "Việc phân biệt chi phí hình thành tài sản (chi phí vốn hoá) và chi phí dùng để xác định lợi nhuận (chi phí thời kỳ) là tuân thủ khái niệm và nguyên tắc kế toán:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cơ sở kế toán tiền"
+    },
+    {
+     "key": "B",
+     "text": "Nguyên tắc phù hợp và cơ sở kế toán dồn tích"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên tắc phù hợp và cơ sở kế toán tiền"
+    },
+    {
+     "key": "D",
+     "text": "Cơ sở kế toán dồn tích"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Phân biệt chi phí vốn hóa và chi phí thời kỳ dựa trên nguyên tắc phù hợp và cơ sở dồn tích.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-41",
+   "num": 41,
+   "question": "Với lợi nhuận trước thuế 230 triệu đồng và thuế suất thuế thu nhập doanh nghiệp 20%, lợi nhuận sau thuế là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "46 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "276 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "200 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "184 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "LNST = 230 × (1 − 20%) = 184 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-42",
+   "num": 42,
+   "question": "Báo cáo nào sau đây đánh giá khả năng tạo ra tiền và sử dụng tiền của DN?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Báo cáo kết quả hoạt động kinh doanh"
+    },
+    {
+     "key": "B",
+     "text": "Báo cáo lưu chuyển tiền tệ"
+    },
+    {
+     "key": "C",
+     "text": "Bảng cân đối kế toán"
+    },
+    {
+     "key": "D",
+     "text": "Bảng cân đối tài khoản"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Báo cáo lưu chuyển tiền tệ đánh giá khả năng tạo ra và sử dụng tiền.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-43",
+   "num": 43,
+   "question": "Báo cáo nào sau đây tóm tắt tình hình tài chính của DN vào một ngày nhất định?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảng cân đối kế toán"
+    },
+    {
+     "key": "B",
+     "text": "Báo cáo kết quả hoạt động kinh doanh"
+    },
+    {
+     "key": "C",
+     "text": "Báo cáo lưu chuyển tiền tệ"
+    },
+    {
+     "key": "D",
+     "text": "Bảng cân đối tài khoản"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Bảng cân đối kế toán tóm tắt tình hình tài chính tại một thời điểm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-44",
+   "num": 44,
+   "question": "Công ty bán 120.000 sản phẩm với đơn giá bán 7.000 đồng/sản phẩm. Doanh thu bán hàng là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "600 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "840 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "700 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "900 triệu đồng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Doanh thu = 120.000 × 7.000 = 840 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-45",
+   "num": 45,
+   "question": "Công ty bán 120.000 sản phẩm, đơn giá mua 5.000 đồng/sản phẩm. Giá vốn hàng bán là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "750 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "500 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "600 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "840 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Giá vốn = 120.000 × 5.000 = 600 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-46",
+   "num": 46,
+   "question": "Công ty bán một lô hàng hóa có giá bán lớn hơn giá gốc 30 triệu đồng. Nghiệp vụ này làm phát sinh quan hệ đối ứng kế toán:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tài sản giảm, tài sản tăng"
+    },
+    {
+     "key": "B",
+     "text": "Tài sản tăng, nguồn vốn tăng"
+    },
+    {
+     "key": "C",
+     "text": "Tài sản giảm, nguồn vốn giảm"
+    },
+    {
+     "key": "D",
+     "text": "Nguồn vốn giảm, nguồn vốn tăng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Bán có lãi: tài sản (tiền/phải thu) tăng thêm phần lãi, VCSH (nguồn vốn) tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-47",
+   "num": 47,
+   "question": "Công ty có doanh thu 840 triệu đồng, giá vốn 600 triệu đồng, chi phí hao mòn cửa hàng 100 triệu đồng, chi phí thuê địa điểm trong năm 6 triệu đồng và chi phí quản lý 50 triệu đồng. Lợi nhuận kế toán là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "134 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "94 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "74 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "84 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Lợi nhuận = 840 − 600 − 100 − 6 − 50 = 84 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-48",
+   "num": 48,
+   "question": "Công ty sử dụng chứng từ điện tử và thực hiện lưu trữ hoàn toàn trên hệ thống điện tử, không in giấy. Điều kiện nào sau đây không phải là yêu cầu cốt lõi đối với việc lưu trữ này?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảo đảm bảo mật thông tin dữ liệu."
+    },
+    {
+     "key": "B",
+     "text": "Bảo đảm có thể tra cứu trong thời hạn lưu trữ."
+    },
+    {
+     "key": "C",
+     "text": "Bảo đảm an toàn thông tin dữ liệu."
+    },
+    {
+     "key": "D",
+     "text": "Bắt buộc phải in thêm một bản giấy có chữ ký mực."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Lưu trữ điện tử không bắt buộc in thêm bản giấy; yêu cầu cốt lõi là bảo mật, an toàn và tra cứu được.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-49",
+   "num": 49,
+   "question": "Công việc nào phù hợp nhất với kế toán quản trị?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đưa ra ý kiến độc lập về tính trung thực của báo cáo tài chính"
+    },
+    {
+     "key": "B",
+     "text": "Thanh tra việc tuân thủ pháp luật của mọi doanh nghiệp"
+    },
+    {
+     "key": "C",
+     "text": "Lập dự toán chi phí và phân tích doanh thu – chi phí phục vụ nhà quản lý"
+    },
+    {
+     "key": "D",
+     "text": "Công bố chuẩn mực kế toán quốc gia"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Lập dự toán, phân tích doanh thu – chi phí phục vụ nhà quản lý là công việc của kế toán quản trị.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-50",
+   "num": 50,
+   "question": "Cửa hàng phục vụ bán hàng có nguyên giá 1 tỷ đồng, thời gian sử dụng ước tính 10 năm và phân bổ đều. Chi phí hao mòn một năm là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "100 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "50 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "120 triệu đồng"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Khấu hao đều = 1 tỷ / 10 năm = 100 triệu/năm.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-51",
+   "num": 51,
+   "question": "Cuối kỳ, kế toán căn cứ vào Sổ Cái để:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kiểm kê tài sản"
+    },
+    {
+     "key": "B",
+     "text": "Lập hợp đồng"
+    },
+    {
+     "key": "C",
+     "text": "Lập báo cáo tài chính"
+    },
+    {
+     "key": "D",
+     "text": "Tuyển nhân viên"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Cuối kỳ, kế toán căn cứ Sổ Cái (qua bảng cân đối tài khoản) để lập báo cáo tài chính.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-52",
+   "num": 52,
+   "question": "Cuối kỳ, khi đối chiếu Sổ Nhật ký chung với Sổ Cái, tổng số phát sinh Nợ trên Nhật ký chung không bằng tổng số phát sinh Nợ trên Sổ Cái. Nguyên nhân có thể là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có nghiệp vụ được ghi trùng hoặc ghi thiếu khi chuyển sổ"
+    },
+    {
+     "key": "B",
+     "text": "Có nghiệp vụ chưa được chuyển từ Nhật ký chung vào Sổ Cái"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả các đáp án trên"
+    },
+    {
+     "key": "D",
+     "text": "Sai số khi cộng hoặc tổng hợp số liệu"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chênh lệch có thể do ghi trùng, ghi thiếu, chưa chuyển sổ hoặc cộng sai – tất cả các đáp án.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-53",
+   "num": 53,
+   "question": "Doanh thu bán hàng 750 triệu đồng, giá vốn hàng bán 250 triệu đồng, chi phí bán hàng 120 triệu đồng và chi phí quản lý doanh nghiệp 150 triệu đồng. Lợi nhuận trước thuế là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "200 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "180 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "280 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "230 triệu đồng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "LNTT = 750 − 250 − 120 − 150 = 230 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-54",
+   "num": 54,
+   "question": "Đầu tháng 10, doanh nghiệp trả trước 12 triệu đồng tiền thuê cho 6 tháng, tương đương 2 triệu đồng/tháng. Chi phí thuê được tính vào năm hiện tại cho các tháng 10, 11 và 12 là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "12 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "6 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "4 triệu đồng"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chi phí năm hiện tại = 3 tháng × 2 = 6 triệu.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-55",
+   "num": 55,
+   "question": "Giao dịch nào sau đây chỉ thay đổi kết cấu nguồn vốn, không ảnh hưởng đến tổng giá trị nguồn vốn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trích lập quỹ khen thưởng phúc lợi từ lợi nhuận sau thuế chưa phân phối 100 triệu đồng"
+    },
+    {
+     "key": "B",
+     "text": "Chủ sở hữu góp vốn bằng tiền mặt 100 triệu đồng"
+    },
+    {
+     "key": "C",
+     "text": "Vay ngân hàng và nhận bằng tiền gửi ngân hàng 100 triệu đồng"
+    },
+    {
+     "key": "D",
+     "text": "Trả nợ 100 triệu đồng cho nhà cung cấp bằng tiền mặt"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Trích quỹ khen thưởng phúc lợi từ LNST: Nợ 421 / Có 353 – NV này giảm, NV khác tăng, tổng không đổi.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-56",
+   "num": 56,
+   "question": "Giao dịch nào sau đây làm tăng nợ phải trả và tăng tài sản của doanh nghiệp?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Công ty ứng trước 5 triệu đồng cho người bán bằng chuyển khoản để mua hàng"
+    },
+    {
+     "key": "B",
+     "text": "Công ty trả nợ người bán 5 triệu đồng bằng chuyển khoản"
+    },
+    {
+     "key": "C",
+     "text": "Khách hàng trả nợ bằng tiền mặt"
+    },
+    {
+     "key": "D",
+     "text": "Khách hàng ứng trước 5 triệu đồng bằng tiền mặt để mua hàng"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Khách ứng trước bằng tiền mặt: tiền (TS) tăng, nợ phải trả tăng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-57",
+   "num": 57,
+   "question": "Hàng hóa mua đang đi đường kỳ trước nay về nhập kho. Định khoản nào phù hợp?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nợ TK 632 / Có TK 151"
+    },
+    {
+     "key": "B",
+     "text": "Nợ TK 156 / Có TK 151"
+    },
+    {
+     "key": "C",
+     "text": "Nợ TK 156 / Có TK 511"
+    },
+    {
+     "key": "D",
+     "text": "Nợ TK 151 / Có TK 156"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Hàng mua đi đường về nhập kho: Nợ 156 / Có 151.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-58",
+   "num": 58,
+   "question": "Kế toán cung cấp dữ liệu lương của nhân viên cho bạn bè không có thẩm quyền đã vi phạm nguyên tắc nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảo mật"
+    },
+    {
+     "key": "B",
+     "text": "Khách quan"
+    },
+    {
+     "key": "C",
+     "text": "Hoạt động liên tục"
+    },
+    {
+     "key": "D",
+     "text": "Nhất quán"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tiết lộ thông tin cho người không có thẩm quyền là vi phạm nguyên tắc bảo mật.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-59",
+   "num": 59,
+   "question": "Kế toán ghi bên Có của TK Phải thu của khách hàng khi:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khách hàng ứng trước tiền mua hàng"
+    },
+    {
+     "key": "B",
+     "text": "Không có đáp án nào đúng"
+    },
+    {
+     "key": "C",
+     "text": "Công ty mua hàng chưa thanh toán"
+    },
+    {
+     "key": "D",
+     "text": "Khách hàng mua hàng chưa thanh toán tiền"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Bên Có TK 131 ghi khi khách trả nợ hoặc khách ứng trước tiền mua hàng.",
+   "needsReview": false,
+   "incomplete": false
+  },
+  {
+   "id": "thi-thu-4-60",
+   "num": 60,
+   "question": "Khái niệm kỳ kế toán cho phép doanh nghiệp:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tự do thay đổi phương pháp kế toán mỗi tháng"
+    },
+    {
+     "key": "B",
+     "text": "Bỏ qua các nghiệp vụ chưa thu hoặc chưa chi tiền"
+    },
+    {
+     "key": "C",
+     "text": "Chỉ ghi nhận nghiệp vụ khi doanh nghiệp giải thể"
+    },
+    {
+     "key": "D",
+     "text": "Chia thời gian hoạt động liên tục thành các kỳ để lập báo cáo"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kỳ kế toán chia thời gian hoạt động liên tục của doanh nghiệp thành các kỳ để lập báo cáo.",
+   "needsReview": false,
+   "incomplete": false
+  }
+ ]
+}
