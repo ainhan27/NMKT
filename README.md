@@ -4,9 +4,9 @@
 
 ## Dữ liệu
 
-- `src/data/*.json`: mỗi đề một file (Đề 06, 103, 105, 223, 233, 345, 132 và Đề thi thử 1–4), **569 câu**.
+- `src/data/*.json`: mỗi đề một file (Đề 06, 103, 105, 223, 233, 345, 132 và Đề thi thử 1–5), **629 câu**.
 - Mỗi câu gồm: nội dung, các phương án, đáp án, lời giải; `needsReview: true` nghĩa là đề gốc bị mờ/cắt hoặc có thể hiểu theo nhiều cách; `incomplete: true` nghĩa là đề gốc bị thiếu phương án (không tính điểm).
-- Đáp án và lời giải do Claude soạn vì file đề gốc không kèm đáp án. Hãy đối chiếu với giáo trình, đặc biệt các câu có nhãn **Cần kiểm tra**.
+- Đáp án và lời giải của Đề thi thử 5 lấy từ file đề kèm đáp án; các đề còn lại do Claude soạn vì file đề gốc không kèm đáp án. Hãy đối chiếu với giáo trình, đặc biệt các câu có nhãn **Cần kiểm tra**.
 
 ## Tính năng
 

@@ -6,3 +6,7 @@ Thumbs.db
 
 # File đề gốc: dữ liệu đã được trích sang src/data/, không cần đưa lên repo công khai
 *.docx
+
+# File đề nguồn dạng HTML (đã trích sang src/data/)
+/*.html
+!/index.html
